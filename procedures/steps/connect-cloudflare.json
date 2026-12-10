@@ -1,0 +1,105 @@
+{
+ "id": "connect-cloudflare",
+ "goal": "Connect Cloudflare Email",
+ "note": "The steps to get the keys are shown beside the form (provider leaf: get_keys).",
+ "requires": [
+  "FSM-PROV-1",
+  "FSM-CONN-5"
+ ],
+ "aliases": [
+  "set up Cloudflare Email",
+  "connect cloudflare",
+  "cloudflare api key",
+  "set up cloudflare"
+ ],
+ "steps": [
+  {
+   "n": 1,
+   "do": "In the WordPress sidebar, go to Settings → FluentSMTP",
+   "label": "FluentSMTP",
+   "screen": "wp_admin_menu",
+   "route": null,
+   "source": "app/Hooks/Handlers/AdminMenuHandler.php:146"
+  },
+  {
+   "n": 2,
+   "do": "Click Settings in the FluentSMTP top bar",
+   "label": "Settings",
+   "screen": "cmp:Application.vue",
+   "route": null,
+   "source": "resources/admin/Application.vue:118"
+  },
+  {
+   "n": 3,
+   "do": "Click Add Connection",
+   "label": "Add Connection",
+   "screen": "cmp:Modules/Settings/Connections.vue",
+   "route": null,
+   "source": "resources/admin/Modules/Settings/Connections.vue:35"
+  },
+  {
+   "n": 4,
+   "do": "Under Or choose another service, pick Cloudflare Email",
+   "label": "Cloudflare Email",
+   "screen": "provider_picker",
+   "route": "/connection",
+   "source": "app/Services/Mailer/Providers/config.php:432"
+  },
+  {
+   "n": 5,
+   "do": "Choose where to keep the key: Store in Database (encrypted) or Store in wp-config.php",
+   "label": "Store in Database",
+   "screen": "cmp:Modules/Settings/Partials/Providers/Cloudflare.vue",
+   "route": null,
+   "source": "resources/admin/Modules/Settings/Partials/Providers/Cloudflare.vue:6"
+  },
+  {
+   "n": 6,
+   "do": "Fill in API Token",
+   "label": "API Token",
+   "screen": "cmp:Modules/Settings/Partials/Providers/Cloudflare.vue",
+   "route": null,
+   "source": "resources/admin/Modules/Settings/Partials/Providers/Cloudflare.vue:13"
+  },
+  {
+   "n": 7,
+   "do": "Fill in Cloudflare Account ID",
+   "label": "Cloudflare Account ID",
+   "screen": "cmp:Modules/Settings/Partials/Providers/Cloudflare.vue",
+   "route": null,
+   "source": "resources/admin/Modules/Settings/Partials/Providers/Cloudflare.vue:46"
+  },
+  {
+   "n": 8,
+   "do": "Under Sender Settings, enter the From Email",
+   "label": "From Email",
+   "screen": "cmp:Modules/Settings/ConnectionWizard.vue",
+   "route": null,
+   "source": "resources/admin/Modules/Settings/ConnectionWizard.vue:90"
+  },
+  {
+   "n": 9,
+   "do": "Enter the From Name",
+   "label": "From Name",
+   "screen": "cmp:Modules/Settings/ConnectionWizard.vue",
+   "route": null,
+   "source": "resources/admin/Modules/Settings/ConnectionWizard.vue:140"
+  },
+  {
+   "n": 10,
+   "do": "Leave Force From Email (recommended) on unless another plugin must choose the From address",
+   "label": "Force From Email (recommended)",
+   "screen": "cmp:Modules/Settings/ConnectionWizard.vue",
+   "route": null,
+   "source": "resources/admin/Modules/Settings/ConnectionWizard.vue:111"
+  },
+  {
+   "n": 11,
+   "do": "Click Save Connection Settings — FluentSMTP checks the keys before saving",
+   "label": "Save Connection Settings",
+   "screen": "cmp:Modules/Settings/ConnectionWizard.vue",
+   "route": null,
+   "source": "resources/admin/Modules/Settings/ConnectionWizard.vue:175"
+  }
+ ]
+}

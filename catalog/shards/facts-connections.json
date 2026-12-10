@@ -1,0 +1,174 @@
+{
+ "area": "connections",
+ "facts": [
+  {
+   "id": "FSM-PROV-1",
+   "area": "connections",
+   "statement": "FluentSMTP can send through 15 email services: toSend, any SMTP server, Amazon SES, Mailgun, SendGrid, Brevo (shown as Sendinblue), SparkPost, Netcore (formerly Pepipost), Postmark, Elastic Email, SMTP2GO, Gmail or Google Workspace, Outlook or Office 365, Cloudflare Email, and PHP mail().",
+   "cites": [
+    {
+     "at": "app/Services/Mailer/Providers/config.php:7",
+     "contains": "'tosend'      => ["
+    },
+    {
+     "at": "app/Services/Mailer/Providers/config.php:430",
+     "contains": "'cloudflare'  => ["
+    },
+    {
+     "at": "app/Services/Mailer/Providers/config.php:454",
+     "contains": "'default'     => ["
+    }
+   ]
+  },
+  {
+   "id": "FSM-PROV-2",
+   "area": "connections",
+   "statement": "toSend is made by the FluentSMTP team. It is listed first and marked Recommended when adding a connection; it offers a 30-day free trial with 5,000 emails and no card.",
+   "cites": [
+    {
+     "at": "app/Services/Mailer/Providers/config.php:23",
+     "contains": "toSend is made by the FluentSMTP team"
+    },
+    {
+     "at": "app/Services/Mailer/Providers/config.php:28",
+     "contains": "'recommended'        => true"
+    },
+    {
+     "at": "resources/admin/Modules/Settings/Partials/_ConnectionSelector.vue:19",
+     "contains": "Recommended provider"
+    }
+   ]
+  },
+  {
+   "id": "FSM-PROV-3",
+   "area": "connections",
+   "statement": "Gmail/Google Workspace and Outlook/Office 365 connect by signing in to Google or Microsoft (an Authenticate button) after pasting your app's Client ID and Secret, instead of a password.",
+   "cites": [
+    {
+     "at": "resources/admin/Modules/Settings/Partials/Providers/Gmail.vue:95",
+     "contains": "Authenticate with Google"
+    },
+    {
+     "at": "resources/admin/Modules/Settings/Partials/Providers/Outlook.vue:104",
+     "contains": "Authenticate with Office365"
+    }
+   ]
+  },
+  {
+   "id": "FSM-PROV-4",
+   "area": "connections",
+   "statement": "PHP mail() does not use SMTP or an email service; FluentSMTP warns that it will not improve delivery on your site.",
+   "cites": [
+    {
+     "at": "app/Services/TransStrings.php:444",
+     "contains": "'__DEFAULT_MAIL_WARNING'"
+    }
+   ]
+  },
+  {
+   "id": "FSM-PROV-5",
+   "area": "connections",
+   "statement": "Every connection form shows the steps to get the keys it asks for, with a link to the full guide, beside the form.",
+   "cites": [
+    {
+     "at": "app/Services/Mailer/Providers/config.php:11",
+     "contains": "Shown beside the form, as the steps to get the keys it asks for."
+    },
+    {
+     "at": "resources/admin/Modules/Settings/Partials/ProviderHelp.vue:12",
+     "contains": "Read the full guide"
+    }
+   ]
+  },
+  {
+   "id": "FSM-KEY-1",
+   "area": "connections",
+   "statement": "API keys and passwords can be stored in the database (encrypted with your WordPress SALT keys) or kept out of the database entirely by defining them in wp-config.php.",
+   "cites": [
+    {
+     "at": "resources/admin/Modules/Settings/Partials/Providers/Tosend.vue:17",
+     "contains": "Encrypted with your WordPress SALT keys"
+    },
+    {
+     "at": "resources/admin/Modules/Settings/Partials/Providers/Tosend.vue:25",
+     "contains": "The key never enters the database"
+    }
+   ]
+  },
+  {
+   "id": "FSM-CONN-1",
+   "area": "connections",
+   "statement": "You can have several connections at once. Mail sent from a connection's own From address always goes through that connection; everything else goes through the Default, and if that fails, the Fallback.",
+   "cites": [
+    {
+     "at": "app/Services/TransStrings.php:500",
+     "contains": "'__routing_rule'"
+    },
+    {
+     "at": "resources/admin/Modules/Settings/Connections.vue:170",
+     "contains": "$t('Set as Default')"
+    },
+    {
+     "at": "resources/admin/Modules/Settings/Connections.vue:174",
+     "contains": "$t('Set as Fallback')"
+    }
+   ]
+  },
+  {
+   "id": "FSM-CONN-2",
+   "area": "connections",
+   "statement": "When the Default connection fails and a Fallback is set, FluentSMTP retries through the Fallback and notes in the log that the fallback was used.",
+   "cites": [
+    {
+     "at": "app/Services/Mailer/BaseHandler.php:897",
+     "contains": "Sent using fallback connection "
+    }
+   ]
+  },
+  {
+   "id": "FSM-CONN-3",
+   "area": "connections",
+   "statement": "Force From Email (recommended) makes every email that is not already routed to another connection go out from the connection's From Email, whatever address the sending plugin set. Force Sender Name does the same for the From Name.",
+   "cites": [
+    {
+     "at": "app/Services/TransStrings.php:498",
+     "contains": "'__from_email_tooltip'"
+    },
+    {
+     "at": "app/Services/TransStrings.php:454",
+     "contains": "'__FORCE_SENDER_NAME_TIP'"
+    }
+   ]
+  },
+  {
+   "id": "FSM-CONN-4",
+   "area": "connections",
+   "statement": "toSend and Amazon SES connections can send as several From addresses (Manage Additional Senders); added addresses must be on a verified domain.",
+   "cites": [
+    {
+     "at": "app/Services/Mailer/Providers/config.php:36",
+     "contains": "toSend and SES let one connection send as several From addresses"
+    },
+    {
+     "at": "resources/admin/Modules/Settings/SenderManager.vue:35",
+     "contains": "The email address must match the domain:"
+    }
+   ]
+  },
+  {
+   "id": "FSM-CONN-5",
+   "area": "connections",
+   "statement": "Saving a connection checks the credentials with the service first; wrong keys are reported instead of saved silently.",
+   "cites": [
+    {
+     "at": "resources/admin/Modules/Settings/ConnectionWizard.vue:183",
+     "contains": "Checking these settings..."
+    },
+    {
+     "at": "app/Services/TransStrings.php:515",
+     "contains": "'save_connection_error_2'"
+    }
+   ]
+  }
+ ]
+}

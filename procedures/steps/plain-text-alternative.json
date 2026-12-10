@@ -1,0 +1,45 @@
+{
+ "id": "plain-text-alternative",
+ "goal": "Send a plain text copy with every HTML email",
+ "note": null,
+ "requires": [
+  "FSM-TEXT-1"
+ ],
+ "aliases": [
+  "plain text version"
+ ],
+ "steps": [
+  {
+   "n": 1,
+   "do": "In the WordPress sidebar, go to Settings → FluentSMTP",
+   "label": "FluentSMTP",
+   "screen": "wp_admin_menu",
+   "route": null,
+   "source": "app/Hooks/Handlers/AdminMenuHandler.php:146"
+  },
+  {
+   "n": 2,
+   "do": "Click Settings in the FluentSMTP top bar",
+   "label": "Settings",
+   "screen": "cmp:Application.vue",
+   "route": null,
+   "source": "resources/admin/Application.vue:118"
+  },
+  {
+   "n": 3,
+   "do": "Switch on Plain Text Alternative (beta)",
+   "label": "Plain Text Alternative (beta)",
+   "screen": "cmp:Modules/Settings/_GeneralSettings.vue",
+   "route": null,
+   "source": "resources/admin/Modules/Settings/_GeneralSettings.vue:79"
+  },
+  {
+   "n": 4,
+   "do": "Click Save Settings",
+   "label": "Save Settings",
+   "screen": "cmp:Modules/Settings/_GeneralSettings.vue",
+   "route": null,
+   "source": "resources/admin/Modules/Settings/_GeneralSettings.vue:89"
+  }
+ ]
+}

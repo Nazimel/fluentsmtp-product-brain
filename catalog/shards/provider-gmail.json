@@ -1,0 +1,138 @@
+{
+ "key": "gmail",
+ "title": "Gmail or Google Workspace",
+ "also_called": [
+  "Google",
+  "G Suite"
+ ],
+ "at": "app/Services/Mailer/Providers/config.php:362",
+ "title_at": "app/Services/Mailer/Providers/config.php:364",
+ "get_keys": {
+  "heading_at": "app/Services/Mailer/Providers/config.php:367",
+  "steps": [
+   {
+    "text": "Create a project in the Google Cloud Console and enable the Gmail API.",
+    "at": "app/Services/Mailer/Providers/config.php:371"
+   },
+   {
+    "text": "Set up Google Auth Platform (OAuth consent screen). For an External app, publish it: in Testing, access expires after 7 days.",
+    "at": "app/Services/Mailer/Providers/config.php:372"
+   },
+   {
+    "text": "Create an OAuth client of type Web application, and add the Authorized Redirect URI shown here to it.",
+    "at": "app/Services/Mailer/Providers/config.php:373"
+   },
+   {
+    "text": "Paste the client ID and secret, click Authenticate with Google, then paste the code into Access Token and save.",
+    "at": "app/Services/Mailer/Providers/config.php:374"
+   }
+  ]
+ },
+ "guide": {
+  "url": "https://fluentsmtp.com/docs/connect-gmail-or-google-workspace-emails-with-fluentsmtp/",
+  "at": "app/Services/Mailer/Providers/config.php:369"
+ },
+ "settings_saved": [
+  "sender_name",
+  "sender_email",
+  "force_from_name",
+  "return_path",
+  "key_store",
+  "client_id",
+  "client_secret",
+  "auth_token",
+  "access_token",
+  "refresh_token"
+ ],
+ "options_at": "app/Services/Mailer/Providers/config.php:378",
+ "regions": null,
+ "additional_senders": {
+  "supported": false
+ },
+ "recommended": null,
+ "form": {
+  "screen": "cmp:Modules/Settings/Partials/Providers/Gmail.vue",
+  "fields": [
+   {
+    "label": "Gmail / Google Workspace API Settings",
+    "kind": "heading",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/Gmail.vue:5"
+   },
+   {
+    "label": "Store in Database",
+    "kind": "radio",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/Gmail.vue:8"
+   },
+   {
+    "label": "Store in wp-config.php",
+    "kind": "radio",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/Gmail.vue:9"
+   },
+   {
+    "label": "Application Client ID",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/Gmail.vue:16"
+   },
+   {
+    "label": "Application Client Secret",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/Gmail.vue:38"
+   },
+   {
+    "label": "Disable Encryption for Application Client Secret (Not Recommended)",
+    "kind": "checkbox",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/Gmail.vue:53"
+   },
+   {
+    "label": "Your Application Client Secret will be stored as readable text in the database. Only turn this on if a security plugin on this site rotates the WordPress SALT keys, which would otherwise invalidate the encrypted value.",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/Gmail.vue:57"
+   },
+   {
+    "label": "Copy the snippet below, replace the stars with your own credentials, and paste it into your site's wp-config.php file.",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/Gmail.vue:67"
+   },
+   {
+    "label": "Authorized Redirect URI",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/Gmail.vue:76"
+   },
+   {
+    "label": "Add",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/Gmail.vue:78"
+   },
+   {
+    "label": "https://fluentsmtp.com/gapi/",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/Gmail.vue:78"
+   },
+   {
+    "label": "to the",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/Gmail.vue:78"
+   },
+   {
+    "label": "Authorized Redirect URIs",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/Gmail.vue:78"
+   },
+   {
+    "label": "list in your Google Cloud project, or authentication will be refused.",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/Gmail.vue:78"
+   },
+   {
+    "label": "Access Token",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/Gmail.vue:104"
+   },
+   {
+    "label": "Send a test email to confirm the connection works.",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/Gmail.vue:111"
+   }
+  ]
+ }
+}

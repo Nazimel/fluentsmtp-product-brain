@@ -1,0 +1,20 @@
+{
+ "area": "developer",
+ "facts": [
+  {
+   "id": "FSM-CLI-1",
+   "area": "developer",
+   "statement": "Developers can test sending, check connection health, see stats and prune logs from WP-CLI.",
+   "cites": [
+    {
+     "at": "app/Services/CliHandler.php:110",
+     "contains": "public function health("
+    },
+    {
+     "at": "app/Services/CliHandler.php:191",
+     "contains": "public function prune_logs("
+    }
+   ]
+  }
+ ]
+}

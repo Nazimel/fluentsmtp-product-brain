@@ -1,0 +1,118 @@
+{
+ "id": "connect-gmail",
+ "goal": "Connect Gmail or Google Workspace",
+ "note": "Then send a test email to confirm the connection works.",
+ "requires": [
+  "FSM-PROV-3"
+ ],
+ "aliases": [
+  "connect gmail",
+  "set up gmail"
+ ],
+ "steps": [
+  {
+   "n": 1,
+   "do": "In the WordPress sidebar, go to Settings → FluentSMTP",
+   "label": "FluentSMTP",
+   "screen": "wp_admin_menu",
+   "route": null,
+   "source": "app/Hooks/Handlers/AdminMenuHandler.php:146"
+  },
+  {
+   "n": 2,
+   "do": "Click Settings in the FluentSMTP top bar",
+   "label": "Settings",
+   "screen": "cmp:Application.vue",
+   "route": null,
+   "source": "resources/admin/Application.vue:118"
+  },
+  {
+   "n": 3,
+   "do": "Click Add Connection",
+   "label": "Add Connection",
+   "screen": "cmp:Modules/Settings/Connections.vue",
+   "route": null,
+   "source": "resources/admin/Modules/Settings/Connections.vue:35"
+  },
+  {
+   "n": 4,
+   "do": "Under Or choose another service, pick Gmail or Google Workspace",
+   "label": "Gmail or Google Workspace",
+   "screen": "provider_picker",
+   "route": "/connection",
+   "source": "app/Services/Mailer/Providers/config.php:364"
+  },
+  {
+   "n": 5,
+   "do": "Choose where to keep the key: Store in Database (encrypted) or Store in wp-config.php",
+   "label": "Store in Database",
+   "screen": "cmp:Modules/Settings/Partials/Providers/Gmail.vue",
+   "route": null,
+   "source": "resources/admin/Modules/Settings/Partials/Providers/Gmail.vue:8"
+  },
+  {
+   "n": 6,
+   "do": "Paste the Application Client ID",
+   "label": "Application Client ID",
+   "screen": "cmp:Modules/Settings/Partials/Providers/Gmail.vue",
+   "route": null,
+   "source": "resources/admin/Modules/Settings/Partials/Providers/Gmail.vue:16"
+  },
+  {
+   "n": 7,
+   "do": "Paste the Application Client Secret",
+   "label": "Application Client Secret",
+   "screen": "cmp:Modules/Settings/Partials/Providers/Gmail.vue",
+   "route": null,
+   "source": "resources/admin/Modules/Settings/Partials/Providers/Gmail.vue:38"
+  },
+  {
+   "n": 8,
+   "do": "Copy the Authorized Redirect URI into your Google Cloud project",
+   "label": "Authorized Redirect URI",
+   "screen": "cmp:Modules/Settings/Partials/Providers/Gmail.vue",
+   "route": null,
+   "source": "resources/admin/Modules/Settings/Partials/Providers/Gmail.vue:76"
+  },
+  {
+   "n": 9,
+   "do": "Click Authenticate with Google and approve access",
+   "label": "Authenticate with Google",
+   "screen": "cmp:Modules/Settings/Partials/Providers/Gmail.vue",
+   "route": null,
+   "source": "resources/admin/Modules/Settings/Partials/Providers/Gmail.vue:97"
+  },
+  {
+   "n": 10,
+   "do": "Under Sender Settings, enter the From Email",
+   "label": "From Email",
+   "screen": "cmp:Modules/Settings/ConnectionWizard.vue",
+   "route": null,
+   "source": "resources/admin/Modules/Settings/ConnectionWizard.vue:90"
+  },
+  {
+   "n": 11,
+   "do": "Enter the From Name",
+   "label": "From Name",
+   "screen": "cmp:Modules/Settings/ConnectionWizard.vue",
+   "route": null,
+   "source": "resources/admin/Modules/Settings/ConnectionWizard.vue:140"
+  },
+  {
+   "n": 12,
+   "do": "Leave Force From Email (recommended) on unless another plugin must choose the From address",
+   "label": "Force From Email (recommended)",
+   "screen": "cmp:Modules/Settings/ConnectionWizard.vue",
+   "route": null,
+   "source": "resources/admin/Modules/Settings/ConnectionWizard.vue:111"
+  },
+  {
+   "n": 13,
+   "do": "Click Save Connection Settings — FluentSMTP checks the keys before saving",
+   "label": "Save Connection Settings",
+   "screen": "cmp:Modules/Settings/ConnectionWizard.vue",
+   "route": null,
+   "source": "resources/admin/Modules/Settings/ConnectionWizard.vue:175"
+  }
+ ]
+}

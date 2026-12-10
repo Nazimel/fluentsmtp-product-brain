@@ -1,0 +1,70 @@
+{
+ "id": "alerts-telegram",
+ "goal": "Get Telegram alerts when an email fails",
+ "note": "FluentSMTP recommends one alert channel at a time.",
+ "requires": [
+  "FSM-ALERT-1"
+ ],
+ "aliases": [
+  "telegram notification",
+  "telegram alert"
+ ],
+ "steps": [
+  {
+   "n": 1,
+   "do": "Go to Settings → FluentSMTP",
+   "label": "FluentSMTP",
+   "screen": "wp_admin_menu",
+   "route": null,
+   "source": "app/Hooks/Handlers/AdminMenuHandler.php:146"
+  },
+  {
+   "n": 2,
+   "do": "Click Alerts",
+   "label": "Alerts",
+   "screen": "cmp:Application.vue",
+   "route": null,
+   "source": "resources/admin/Application.vue:120"
+  },
+  {
+   "n": 3,
+   "do": "Click Set Up on Telegram",
+   "label": "Set Up",
+   "screen": "cmp:Modules/NotificationSettings/_AlertListTable.vue",
+   "route": null,
+   "source": "resources/admin/Modules/NotificationSettings/_AlertListTable.vue:51"
+  },
+  {
+   "n": 4,
+   "do": "Fill in Your Email Address",
+   "label": "Your Email Address",
+   "screen": "cmp:Modules/NotificationSettings/_TelegramNotification.vue",
+   "route": null,
+   "source": "resources/admin/Modules/NotificationSettings/_TelegramNotification.vue:11"
+  },
+  {
+   "n": 5,
+   "do": "Click Continue",
+   "label": "Continue",
+   "screen": "cmp:Modules/NotificationSettings/_TelegramNotification.vue",
+   "route": null,
+   "source": "resources/admin/Modules/NotificationSettings/_TelegramNotification.vue:23"
+  },
+  {
+   "n": 6,
+   "do": "Send the Activation Pin to the FluentSMTP bot in Telegram, then click I have sent the code",
+   "label": "I have sent the code",
+   "screen": "cmp:Modules/NotificationSettings/_TelegramNotification.vue",
+   "route": null,
+   "source": "resources/admin/Modules/NotificationSettings/_TelegramNotification.vue:37"
+  },
+  {
+   "n": 7,
+   "do": "Click Send Test Message to check it",
+   "label": "Send Test Message",
+   "screen": "cmp:Modules/NotificationSettings/_ChannelActions.vue",
+   "route": null,
+   "source": "resources/admin/Modules/NotificationSettings/_ChannelActions.vue:13"
+  }
+ ]
+}

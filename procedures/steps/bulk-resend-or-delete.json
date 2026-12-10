@@ -1,0 +1,60 @@
+{
+ "id": "bulk-resend-or-delete",
+ "goal": "Resend or delete many logged emails at once",
+ "note": null,
+ "requires": [
+  "FSM-LOG-4"
+ ],
+ "aliases": [
+  "bulk resend",
+  "bulk delete logs"
+ ],
+ "steps": [
+  {
+   "n": 1,
+   "do": "Go to Settings → FluentSMTP",
+   "label": "FluentSMTP",
+   "screen": "wp_admin_menu",
+   "route": null,
+   "source": "app/Hooks/Handlers/AdminMenuHandler.php:146"
+  },
+  {
+   "n": 2,
+   "do": "Click Email Logs",
+   "label": "Email Logs",
+   "screen": "cmp:Application.vue",
+   "route": null,
+   "source": "resources/admin/Application.vue:119"
+  },
+  {
+   "n": 3,
+   "do": "Tick the emails in the list",
+   "verified": false,
+   "reason": "selection checkboxes have no text label"
+  },
+  {
+   "n": 4,
+   "do": "Open Bulk Action",
+   "label": "Bulk Action",
+   "screen": "cmp:Modules/Logger/BulkAction.vue",
+   "route": null,
+   "source": "resources/admin/Modules/Logger/BulkAction.vue:16"
+  },
+  {
+   "n": 5,
+   "do": "Choose Resend Selected or Delete Selected",
+   "label": "Resend Selected",
+   "screen": "cmp:Modules/Logger/BulkAction.vue",
+   "route": null,
+   "source": "resources/admin/Modules/Logger/BulkAction.vue:23"
+  },
+  {
+   "n": 6,
+   "do": "Click Apply",
+   "label": "Apply",
+   "screen": "cmp:Modules/Logger/BulkAction.vue",
+   "route": null,
+   "source": "resources/admin/Modules/Logger/BulkAction.vue:31"
+  }
+ ]
+}

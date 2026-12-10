@@ -1,0 +1,27 @@
+{
+ "key": "default",
+ "title": "PHP mail()",
+ "also_called": [
+  "PHP mail",
+  "default mail"
+ ],
+ "at": "app/Services/Mailer/Providers/config.php:454",
+ "title_at": "app/Services/Mailer/Providers/config.php:456",
+ "get_keys": null,
+ "guide": null,
+ "settings_saved": [
+  "sender_name",
+  "sender_email",
+  "force_from_name",
+  "force_from_email",
+  "return_path",
+  "key_store"
+ ],
+ "options_at": "app/Services/Mailer/Providers/config.php:459",
+ "regions": null,
+ "additional_senders": {
+  "supported": false
+ },
+ "recommended": null,
+ "form": null
+}

@@ -1,0 +1,24 @@
+{
+ "area": "dashboard",
+ "facts": [
+  {
+   "id": "FSM-DASH-1",
+   "area": "dashboard",
+   "statement": "The Dashboard shows emails sent and failed, active connections and senders, a sending-stats chart, recent activity and alert status. A FluentSMTP widget on the WordPress dashboard shows Today, Last 7 Days and All Time counts.",
+   "cites": [
+    {
+     "at": "resources/admin/Modules/Dashboard/Dashboard.vue:103",
+     "contains": "$t('Emails failed')"
+    },
+    {
+     "at": "resources/admin/Modules/Dashboard/RecentActivity.vue:4",
+     "contains": "Recent Activity"
+    },
+    {
+     "at": "app/Hooks/Handlers/AdminMenuHandler.php:497",
+     "contains": "wp_add_dashboard_widget("
+    }
+   ]
+  }
+ ]
+}

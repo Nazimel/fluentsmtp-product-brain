@@ -1,0 +1,20 @@
+{
+ "area": "help",
+ "facts": [
+  {
+   "id": "FSM-DOCS-1",
+   "area": "help",
+   "statement": "A Documentation screen inside the plugin searches the FluentSMTP guides and lists the guides for the services your site sends through.",
+   "cites": [
+    {
+     "at": "resources/admin/Modules/Misc/Docs.vue:37",
+     "contains": "Search the documentation"
+    },
+    {
+     "at": "resources/admin/Modules/Misc/Docs.vue:99",
+     "contains": "For your connections"
+    }
+   ]
+  }
+ ]
+}

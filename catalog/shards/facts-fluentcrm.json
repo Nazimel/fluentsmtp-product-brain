@@ -1,0 +1,44 @@
+{
+ "area": "fluentcrm",
+ "facts": [
+  {
+   "id": "FSM-CRM-1",
+   "area": "fluentcrm",
+   "statement": "With FluentCRM, FluentSMTP reuses one SMTP connection across a whole bulk send (campaign) instead of reconnecting for each email, and adds an SMTP/Mail Settings link to FluentCRM's quick links.",
+   "cites": [
+    {
+     "at": "app/Hooks/Handlers/BulkSendSessionHandler.php:6",
+     "contains": "Reuses one SMTP connection across a FluentCRM bulk sending session."
+    },
+    {
+     "at": "app/Hooks/filters.php:6",
+     "contains": "__('SMTP/Mail Settings'"
+    }
+   ]
+  }
+ ],
+ "fluentcrm_side": [
+  {
+   "id": "CRM-SMTP-1",
+   "statement": "FluentCRM's own Email Service settings screen (Settings → Email Service) recommends FluentSMTP and can install it.",
+   "crm_key": "SmtpSetup_FluentSMTP_Title",
+   "text": "FluentSMTP: A Free SMTP & Email Service Plugin for WordPress",
+   "fcrm_at": "resources/v3app/src/Modules/Settings/_SmtpEmailSetup.vue:45"
+  },
+  {
+   "id": "CRM-SMTP-2",
+   "statement": "When FluentSMTP is set up, FluentCRM's Email Service screen confirms that WordPress and FluentCRM send through it.",
+   "crm_key": "SmtpSettings.Configured.title",
+   "text": "WordPress and FluentCRM are set to send emails using the FluentSMTP plugin",
+   "fcrm_at": "resources/v3app/src/Modules/Settings/_SmtpEmailSetup.vue:122"
+  },
+  {
+   "id": "CRM-SMTP-3",
+   "statement": "If FluentSMTP is installed but has no working connection, FluentCRM's Email Service screen warns that it is not configured yet.",
+   "crm_key": "SmtpSettings.Configured.failed.desc",
+   "text": "Looks like your FluentSMTP plugin is not configured yet.",
+   "fcrm_at": "resources/v3app/src/Modules/Settings/_SmtpEmailSetup.vue:155"
+  }
+ ],
+ "fluentcrm_side_note": "FluentCRM-side facts about FluentSMTP. Decided 2026-12-10: both brains carry the overlap. These are copied from the FluentCRM brain (FluentCRM 3.3.1, shard help-smtp_settings.json and knowledge/foundations/glossary.md); scripts/check-crm-drift.py compares them on every build and reports any difference. Citations point at FluentCRM source, not FluentSMTP."
+}

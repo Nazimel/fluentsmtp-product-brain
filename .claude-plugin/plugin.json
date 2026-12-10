@@ -1,0 +1,10 @@
+{
+  "name": "fluentsmtp-product-brain",
+  "description": "Verified FluentSMTP product facts — what it does, which email services it connects to, and the exact clicks and fields for setting each up. Every fact and click path is checked against the plugin source.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Nazimel"
+  },
+  "license": "UNLICENSED",
+  "skills": "./skills"
+}

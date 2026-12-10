@@ -1,0 +1,126 @@
+{
+ "id": "connect-outlook",
+ "goal": "Connect Outlook or Office 365",
+ "note": "Then send a test email to confirm the connection works.",
+ "requires": [
+  "FSM-PROV-3"
+ ],
+ "aliases": [
+  "connect outlook",
+  "set up outlook"
+ ],
+ "steps": [
+  {
+   "n": 1,
+   "do": "In the WordPress sidebar, go to Settings → FluentSMTP",
+   "label": "FluentSMTP",
+   "screen": "wp_admin_menu",
+   "route": null,
+   "source": "app/Hooks/Handlers/AdminMenuHandler.php:146"
+  },
+  {
+   "n": 2,
+   "do": "Click Settings in the FluentSMTP top bar",
+   "label": "Settings",
+   "screen": "cmp:Application.vue",
+   "route": null,
+   "source": "resources/admin/Application.vue:118"
+  },
+  {
+   "n": 3,
+   "do": "Click Add Connection",
+   "label": "Add Connection",
+   "screen": "cmp:Modules/Settings/Connections.vue",
+   "route": null,
+   "source": "resources/admin/Modules/Settings/Connections.vue:35"
+  },
+  {
+   "n": 4,
+   "do": "Under Or choose another service, pick Outlook or Office 365",
+   "label": "Outlook or Office 365",
+   "screen": "provider_picker",
+   "route": "/connection",
+   "source": "app/Services/Mailer/Providers/config.php:394"
+  },
+  {
+   "n": 5,
+   "do": "Choose where to keep the key: Store in Database (encrypted) or Store in wp-config.php",
+   "label": "Store in Database",
+   "screen": "cmp:Modules/Settings/Partials/Providers/Outlook.vue",
+   "route": null,
+   "source": "resources/admin/Modules/Settings/Partials/Providers/Outlook.vue:5"
+  },
+  {
+   "n": 6,
+   "do": "Paste the Application Client ID",
+   "label": "Application Client ID",
+   "screen": "cmp:Modules/Settings/Partials/Providers/Outlook.vue",
+   "route": null,
+   "source": "resources/admin/Modules/Settings/Partials/Providers/Outlook.vue:13"
+  },
+  {
+   "n": 7,
+   "do": "Paste the Application Client Secret",
+   "label": "Application Client Secret",
+   "screen": "cmp:Modules/Settings/Partials/Providers/Outlook.vue",
+   "route": null,
+   "source": "resources/admin/Modules/Settings/Partials/Providers/Outlook.vue:35"
+  },
+  {
+   "n": 8,
+   "do": "Copy the App Callback URL into your Microsoft app registration",
+   "label": "App Callback URL (paste this into your Microsoft app)",
+   "screen": "cmp:Modules/Settings/Partials/Providers/Outlook.vue",
+   "route": null,
+   "source": "resources/admin/Modules/Settings/Partials/Providers/Outlook.vue:94"
+  },
+  {
+   "n": 9,
+   "do": "Fill in Directory (tenant) ID only if your app is single-tenant",
+   "label": "Directory (tenant) ID",
+   "screen": "cmp:Modules/Settings/Partials/Providers/Outlook.vue",
+   "route": null,
+   "source": "resources/admin/Modules/Settings/Partials/Providers/Outlook.vue:76"
+  },
+  {
+   "n": 10,
+   "do": "Click Authenticate with Office365 and approve access",
+   "label": "Authenticate with Office365",
+   "screen": "cmp:Modules/Settings/Partials/Providers/Outlook.vue",
+   "route": null,
+   "source": "resources/admin/Modules/Settings/Partials/Providers/Outlook.vue:105"
+  },
+  {
+   "n": 11,
+   "do": "Under Sender Settings, enter the From Email",
+   "label": "From Email",
+   "screen": "cmp:Modules/Settings/ConnectionWizard.vue",
+   "route": null,
+   "source": "resources/admin/Modules/Settings/ConnectionWizard.vue:90"
+  },
+  {
+   "n": 12,
+   "do": "Enter the From Name",
+   "label": "From Name",
+   "screen": "cmp:Modules/Settings/ConnectionWizard.vue",
+   "route": null,
+   "source": "resources/admin/Modules/Settings/ConnectionWizard.vue:140"
+  },
+  {
+   "n": 13,
+   "do": "Leave Force From Email (recommended) on unless another plugin must choose the From address",
+   "label": "Force From Email (recommended)",
+   "screen": "cmp:Modules/Settings/ConnectionWizard.vue",
+   "route": null,
+   "source": "resources/admin/Modules/Settings/ConnectionWizard.vue:111"
+  },
+  {
+   "n": 14,
+   "do": "Click Save Connection Settings — FluentSMTP checks the keys before saving",
+   "label": "Save Connection Settings",
+   "screen": "cmp:Modules/Settings/ConnectionWizard.vue",
+   "route": null,
+   "source": "resources/admin/Modules/Settings/ConnectionWizard.vue:175"
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "id": "send-test-email",
+ "goal": "Send a test email",
+ "note": "The result shows the maximum sending speed of the connection.",
+ "requires": [
+  "FSM-TEST-1"
+ ],
+ "aliases": [
+  "send a test",
+  "check email works"
+ ],
+ "steps": [
+  {
+   "n": 1,
+   "do": "Go to Settings → FluentSMTP",
+   "label": "FluentSMTP",
+   "screen": "wp_admin_menu",
+   "route": null,
+   "source": "app/Hooks/Handlers/AdminMenuHandler.php:146"
+  },
+  {
+   "n": 2,
+   "do": "Click Send Test Email in the top bar",
+   "label": "Send Test Email",
+   "screen": "cmp:Application.vue",
+   "route": null,
+   "source": "resources/admin/Application.vue:45"
+  },
+  {
+   "n": 3,
+   "do": "Pick the From address (empty = the default connection)",
+   "label": "From",
+   "screen": "cmp:Modules/Test/Test.vue",
+   "route": null,
+   "source": "resources/admin/Modules/Test/Test.vue:21"
+  },
+  {
+   "n": 4,
+   "do": "Enter the Send To address",
+   "label": "Send To",
+   "screen": "cmp:Modules/Test/Test.vue",
+   "route": null,
+   "source": "resources/admin/Modules/Test/Test.vue:39"
+  },
+  {
+   "n": 5,
+   "do": "Leave HTML on, or turn it off for plain text",
+   "label": "HTML",
+   "screen": "cmp:Modules/Test/Test.vue",
+   "route": null,
+   "source": "resources/admin/Modules/Test/Test.vue:58"
+  },
+  {
+   "n": 6,
+   "do": "Click Send Test Email",
+   "label": "Send Test Email",
+   "screen": "cmp:Modules/Test/Test.vue",
+   "route": null,
+   "source": "resources/admin/Modules/Test/Test.vue:15"
+  }
+ ]
+}

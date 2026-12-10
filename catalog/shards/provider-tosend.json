@@ -1,0 +1,101 @@
+{
+ "key": "tosend",
+ "title": "toSend",
+ "also_called": [],
+ "at": "app/Services/Mailer/Providers/config.php:7",
+ "title_at": "app/Services/Mailer/Providers/config.php:9",
+ "get_keys": {
+  "heading_at": "app/Services/Mailer/Providers/config.php:12",
+  "steps": [
+   {
+    "text": "In the toSend dashboard, add your sending domain and publish its DNS records. Wait until it shows Verified.",
+    "at": "app/Services/Mailer/Providers/config.php:16"
+   },
+   {
+    "text": "Open API Keys and create a sending key, not an Admin key. It is shown only once.",
+    "at": "app/Services/Mailer/Providers/config.php:17"
+   },
+   {
+    "text": "Paste it here and save.",
+    "at": "app/Services/Mailer/Providers/config.php:18"
+   }
+  ]
+ },
+ "guide": {
+  "url": "https://tosend.com/docs/guide/wordpress/",
+  "at": "app/Services/Mailer/Providers/config.php:14"
+ },
+ "settings_saved": [
+  "sender_name",
+  "sender_email",
+  "force_from_name",
+  "force_from_email",
+  "api_key",
+  "key_store",
+  "additional_senders"
+ ],
+ "options_at": "app/Services/Mailer/Providers/config.php:44",
+ "regions": null,
+ "additional_senders": {
+  "supported": true,
+  "at": "app/Services/Mailer/Providers/config.php:43"
+ },
+ "recommended": {
+  "at": "app/Services/Mailer/Providers/config.php:28"
+ },
+ "form": {
+  "screen": "cmp:Modules/Settings/Partials/Providers/Tosend.vue",
+  "fields": [
+   {
+    "label": "API key",
+    "kind": "heading",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/Tosend.vue:3"
+   },
+   {
+    "label": "In the database",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/Tosend.vue:16"
+   },
+   {
+    "label": "Paste it below. Encrypted with your WordPress SALT keys.",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/Tosend.vue:17"
+   },
+   {
+    "label": "In wp-config.php",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/Tosend.vue:24"
+   },
+   {
+    "label": "Define a constant. The key never enters the database.",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/Tosend.vue:25"
+   },
+   {
+    "label": "API Key",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/Tosend.vue:33"
+   },
+   {
+    "label": "Store without encryption (only if a security plugin rotates your SALT keys)",
+    "kind": "checkbox",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/Tosend.vue:45"
+   },
+   {
+    "label": "Copy the snippet below, replace the stars with your own credentials, and paste it into your site's wp-config.php file.",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/Tosend.vue:57"
+   },
+   {
+    "label": "Additional Sender Emails",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/Tosend.vue:71"
+   },
+   {
+    "label": "Add more From addresses that route through this toSend connection. Each email must be on a domain verified in your toSend account — this is checked when you save.",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/Tosend.vue:94"
+   }
+  ]
+ }
+}

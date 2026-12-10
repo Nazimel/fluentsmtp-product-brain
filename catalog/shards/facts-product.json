@@ -1,0 +1,20 @@
+{
+ "area": "product",
+ "facts": [
+  {
+   "id": "FSM-FREE-1",
+   "area": "product",
+   "statement": "FluentSMTP is a free, open-source WordPress plugin, and its makers pledge it will stay free. There is no Pro version.",
+   "cites": [
+    {
+     "at": "app/Services/TransStrings.php:437",
+     "contains": "'__ABOUT_BY'"
+    },
+    {
+     "at": "app/Hooks/Handlers/AdminMenuHandler.php:363",
+     "contains": "is free, and it will stay free"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,150 @@
+{
+ "key": "ses",
+ "title": "Amazon SES",
+ "also_called": [
+  "AWS",
+  "SES"
+ ],
+ "at": "app/Services/Mailer/Providers/config.php:89",
+ "title_at": "app/Services/Mailer/Providers/config.php:91",
+ "get_keys": {
+  "heading_at": "app/Services/Mailer/Providers/config.php:94",
+  "steps": [
+   {
+    "text": "In the Amazon SES console, verify your sending domain or email address under Identities.",
+    "at": "app/Services/Mailer/Providers/config.php:98"
+   },
+   {
+    "text": "In IAM, create a user allowed ses:SendRawEmail. Add ses:ListIdentities and ses:GetSendQuota to show your senders and limits here.",
+    "at": "app/Services/Mailer/Providers/config.php:99"
+   },
+   {
+    "text": "Create an access key for that user (Application running outside AWS) and paste both keys here.",
+    "at": "app/Services/Mailer/Providers/config.php:100"
+   },
+   {
+    "text": "Pick the region where your identities are verified. A new SES account sends only to verified addresses until AWS moves it out of the sandbox in that region.",
+    "at": "app/Services/Mailer/Providers/config.php:101"
+   }
+  ]
+ },
+ "guide": {
+  "url": "https://fluentsmtp.com/docs/set-up-amazon-ses-in-fluent-smtp/",
+  "at": "app/Services/Mailer/Providers/config.php:96"
+ },
+ "settings_saved": [
+  "sender_name",
+  "sender_email",
+  "force_from_name",
+  "force_from_email",
+  "return_path",
+  "access_key",
+  "secret_key",
+  "region",
+  "key_store"
+ ],
+ "options_at": "app/Services/Mailer/Providers/config.php:106",
+ "regions": {
+  "count": 37,
+  "names": [
+   "US East (N. Virginia)",
+   "US East (Ohio)",
+   "US West (N. California)",
+   "US West (Oregon)",
+   "Canada (Central)",
+   "Canada West (Calgary)",
+   "EU (Ireland)",
+   "EU (London)",
+   "Europe (Paris)",
+   "EU (Frankfurt)",
+   "Europe (Milan)",
+   "Europe (Spain)",
+   "Europe (Stockholm)",
+   "Europe (Zurich)",
+   "EU Sovereign Cloud (Germany, Brandenburg)",
+   "Asia Pacific (Mumbai)",
+   "Asia Pacific (Hyderabad)",
+   "Asia Pacific (Jakarta)",
+   "Asia Pacific (Malaysia)",
+   "Asia Pacific (Seoul)",
+   "Asia Pacific (Singapore)",
+   "Asia Pacific (Sydney)",
+   "Asia Pacific (Melbourne)",
+   "Asia Pacific (Tokyo)",
+   "Asia Pacific (Osaka)",
+   "Asia Pacific (Taipei)",
+   "Asia Pacific (New Zealand)",
+   "Asia Pacific (Thailand)",
+   "South America (São Paulo)",
+   "Mexico (Central)",
+   "Middle East (Bahrain)",
+   "Middle East (UAE)",
+   "Israel (Tel Aviv)",
+   "AWS GovCloud (US-West)",
+   "AWS GovCloud (US-East)",
+   "Africa (Cape Town)",
+   "China (Ningxia)"
+  ],
+  "at": "app/Services/Mailer/Providers/config.php:117"
+ },
+ "additional_senders": {
+  "supported": true,
+  "at": "app/Services/Mailer/Providers/config.php:105"
+ },
+ "recommended": null,
+ "form": {
+  "screen": "cmp:Modules/Settings/Partials/Providers/AmazonSes.vue",
+  "fields": [
+   {
+    "label": "Amazon SES API Settings",
+    "kind": "heading",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/AmazonSes.vue:3"
+   },
+   {
+    "label": "Store in Database",
+    "kind": "radio",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/AmazonSes.vue:5"
+   },
+   {
+    "label": "Store in wp-config.php",
+    "kind": "radio",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/AmazonSes.vue:6"
+   },
+   {
+    "label": "Access Key",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/AmazonSes.vue:12"
+   },
+   {
+    "label": "Secret Key",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/AmazonSes.vue:27"
+   },
+   {
+    "label": "Disable Encryption for Secret Key (Not Recommended)",
+    "kind": "checkbox",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/AmazonSes.vue:43"
+   },
+   {
+    "label": "Your Secret Key will be stored as readable text in the database. Only turn this on if a security plugin on this site rotates the WordPress SALT keys, which would otherwise invalidate the encrypted value.",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/AmazonSes.vue:47"
+   },
+   {
+    "label": "Copy the snippet below, replace the stars with your own credentials, and paste it into your site's wp-config.php file.",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/AmazonSes.vue:55"
+   },
+   {
+    "label": "Region",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/AmazonSes.vue:67"
+   },
+   {
+    "label": "(default: US East, N. Virginia / us-east-1)",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/AmazonSes.vue:69"
+   }
+  ]
+ }
+}

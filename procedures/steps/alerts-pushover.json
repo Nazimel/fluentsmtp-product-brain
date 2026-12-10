@@ -1,0 +1,70 @@
+{
+ "id": "alerts-pushover",
+ "goal": "Get Pushover alerts when an email fails",
+ "note": "FluentSMTP recommends one alert channel at a time.",
+ "requires": [
+  "FSM-ALERT-1"
+ ],
+ "aliases": [
+  "pushover notification",
+  "pushover alert"
+ ],
+ "steps": [
+  {
+   "n": 1,
+   "do": "Go to Settings → FluentSMTP",
+   "label": "FluentSMTP",
+   "screen": "wp_admin_menu",
+   "route": null,
+   "source": "app/Hooks/Handlers/AdminMenuHandler.php:146"
+  },
+  {
+   "n": 2,
+   "do": "Click Alerts",
+   "label": "Alerts",
+   "screen": "cmp:Application.vue",
+   "route": null,
+   "source": "resources/admin/Application.vue:120"
+  },
+  {
+   "n": 3,
+   "do": "Click Set Up on Pushover",
+   "label": "Set Up",
+   "screen": "cmp:Modules/NotificationSettings/_AlertListTable.vue",
+   "route": null,
+   "source": "resources/admin/Modules/NotificationSettings/_AlertListTable.vue:51"
+  },
+  {
+   "n": 4,
+   "do": "Fill in API Token",
+   "label": "API Token",
+   "screen": "cmp:Modules/NotificationSettings/_PushoverNotification.vue",
+   "route": null,
+   "source": "resources/admin/Modules/NotificationSettings/_PushoverNotification.vue:9"
+  },
+  {
+   "n": 5,
+   "do": "Fill in User Key",
+   "label": "User Key",
+   "screen": "cmp:Modules/NotificationSettings/_PushoverNotification.vue",
+   "route": null,
+   "source": "resources/admin/Modules/NotificationSettings/_PushoverNotification.vue:13"
+  },
+  {
+   "n": 6,
+   "do": "Click Connect Pushover",
+   "label": "Connect Pushover",
+   "screen": "cmp:Modules/NotificationSettings/_PushoverNotification.vue",
+   "route": null,
+   "source": "resources/admin/Modules/NotificationSettings/_PushoverNotification.vue:21"
+  },
+  {
+   "n": 7,
+   "do": "Click Send Test Message to check it",
+   "label": "Send Test Message",
+   "screen": "cmp:Modules/NotificationSettings/_ChannelActions.vue",
+   "route": null,
+   "source": "resources/admin/Modules/NotificationSettings/_ChannelActions.vue:13"
+  }
+ ]
+}

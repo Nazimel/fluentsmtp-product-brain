@@ -1,0 +1,35 @@
+{
+ "area": "settings",
+ "facts": [
+  {
+   "id": "FSM-SIM-1",
+   "area": "settings",
+   "statement": "Email Simulation stops all email from leaving the site while still logging what would have been sent — useful on staging sites. A notice shows in the admin bar while it is on.",
+   "cites": [
+    {
+     "at": "app/Services/TransStrings.php:449",
+     "contains": "'__Email_Simulation_Label'"
+    },
+    {
+     "at": "app/Hooks/Handlers/AdminMenuHandler.php:457",
+     "contains": "'title'  => __('Email Simulated'"
+    }
+   ]
+  },
+  {
+   "id": "FSM-TEXT-1",
+   "area": "settings",
+   "statement": "Plain Text Alternative (beta) sends a plain-text copy alongside each HTML email, for email apps that cannot show HTML.",
+   "cites": [
+    {
+     "at": "resources/admin/Modules/Settings/_GeneralSettings.vue:76",
+     "contains": "$t('Plain Text Alternative (beta)')"
+    },
+    {
+     "at": "app/Services/TransStrings.php:451",
+     "contains": "'__Email_TEXT_PART_Label'"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "key": "smtp2go",
+ "title": "SMTP2GO",
+ "also_called": [],
+ "at": "app/Services/Mailer/Providers/config.php:338",
+ "title_at": "app/Services/Mailer/Providers/config.php:340",
+ "get_keys": {
+  "heading_at": "app/Services/Mailer/Providers/config.php:343",
+  "steps": [
+   {
+    "text": "Add and verify your sender domain in SMTP2GO.",
+    "at": "app/Services/Mailer/Providers/config.php:347"
+   },
+   {
+    "text": "Create a key under Sending → API Keys.",
+    "at": "app/Services/Mailer/Providers/config.php:348"
+   },
+   {
+    "text": "Paste it here. Keep API Region on Global, or pick the region nearest your server.",
+    "at": "app/Services/Mailer/Providers/config.php:349"
+   }
+  ]
+ },
+ "guide": {
+  "url": "https://fluentsmtp.com/docs/configure-smtp2go-in-fluentsmtp-to-send-emails/",
+  "at": "app/Services/Mailer/Providers/config.php:345"
+ },
+ "settings_saved": [
+  "sender_name",
+  "sender_email",
+  "force_from_name",
+  "api_key",
+  "key_store",
+  "region"
+ ],
+ "options_at": "app/Services/Mailer/Providers/config.php:353",
+ "regions": null,
+ "additional_senders": {
+  "supported": false
+ },
+ "recommended": null,
+ "form": {
+  "screen": "cmp:Modules/Settings/Partials/Providers/Smtp2Go.vue",
+  "fields": [
+   {
+    "label": "SMTP2GO API Settings",
+    "kind": "heading",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/Smtp2Go.vue:3"
+   },
+   {
+    "label": "Store in Database",
+    "kind": "radio",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/Smtp2Go.vue:5"
+   },
+   {
+    "label": "Store in wp-config.php",
+    "kind": "radio",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/Smtp2Go.vue:6"
+   },
+   {
+    "label": "API Key",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/Smtp2Go.vue:13"
+   },
+   {
+    "label": "Disable Encryption for API Key (Not Recommended)",
+    "kind": "checkbox",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/Smtp2Go.vue:24"
+   },
+   {
+    "label": "Your API key will be stored as readable text in the database. Only turn this on if a security plugin on this site rotates the WordPress SALT keys, which would otherwise invalidate the encrypted value.",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/Smtp2Go.vue:28"
+   },
+   {
+    "label": "Copy the snippet below, replace the stars with your own credentials, and paste it into your site's wp-config.php file.",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/Smtp2Go.vue:35"
+   },
+   {
+    "label": "API Region",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/Smtp2Go.vue:44"
+   },
+   {
+    "label": "Global (api.smtp2go.com)",
+    "kind": "option",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/Smtp2Go.vue:46"
+   },
+   {
+    "label": "EU (eu-api.smtp2go.com)",
+    "kind": "option",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/Smtp2Go.vue:47"
+   },
+   {
+    "label": "US (us-api.smtp2go.com)",
+    "kind": "option",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/Smtp2Go.vue:48"
+   },
+   {
+    "label": "AU (au-api.smtp2go.com)",
+    "kind": "option",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/Smtp2Go.vue:49"
+   },
+   {
+    "label": "Sends through the SMTP2GO API servers in this region. Pick the one closest to your web server; your API key works with every region.",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/Smtp2Go.vue:52"
+   }
+  ]
+ }
+}

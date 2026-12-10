@@ -1,0 +1,54 @@
+{
+ "id": "resend-email",
+ "goal": "Resend an email from the log",
+ "note": null,
+ "requires": [
+  "FSM-LOG-4"
+ ],
+ "aliases": [
+  "resend an email",
+  "retry email"
+ ],
+ "steps": [
+  {
+   "n": 1,
+   "do": "Go to Settings → FluentSMTP",
+   "label": "FluentSMTP",
+   "screen": "wp_admin_menu",
+   "route": null,
+   "source": "app/Hooks/Handlers/AdminMenuHandler.php:146"
+  },
+  {
+   "n": 2,
+   "do": "Click Email Logs",
+   "label": "Email Logs",
+   "screen": "cmp:Application.vue",
+   "route": null,
+   "source": "resources/admin/Application.vue:119"
+  },
+  {
+   "n": 3,
+   "do": "Click Resend on the email",
+   "label": "Resend",
+   "screen": "cmp:Modules/Logger/Logs.vue",
+   "route": null,
+   "source": "resources/admin/Modules/Logger/Logs.vue:149"
+  },
+  {
+   "n": 4,
+   "do": "Choose who gets it: original recipients, My account email or A different email address",
+   "label": "A different email address",
+   "screen": "cmp:Modules/Logger/ResendDialog.vue",
+   "route": null,
+   "source": "resources/admin/Modules/Logger/ResendDialog.vue:60"
+  },
+  {
+   "n": 5,
+   "do": "Click Resend",
+   "label": "Resend",
+   "screen": "cmp:Modules/Logger/ResendDialog.vue",
+   "route": null,
+   "source": "resources/admin/Modules/Logger/ResendDialog.vue:95"
+  }
+ ]
+}

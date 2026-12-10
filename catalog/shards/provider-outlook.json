@@ -1,0 +1,135 @@
+{
+ "key": "outlook",
+ "title": "Outlook or Office 365",
+ "also_called": [
+  "Microsoft 365",
+  "Office 365",
+  "Hotmail"
+ ],
+ "at": "app/Services/Mailer/Providers/config.php:392",
+ "title_at": "app/Services/Mailer/Providers/config.php:394",
+ "get_keys": {
+  "heading_at": "app/Services/Mailer/Providers/config.php:397",
+  "steps": [
+   {
+    "text": "In the Microsoft Entra admin center, open Entra ID → App registrations → New registration. Pick any Entra ID tenant plus personal Microsoft accounts; for Single tenant, enter its Directory (tenant) ID here.",
+    "at": "app/Services/Mailer/Providers/config.php:401"
+   },
+   {
+    "text": "Add the App Callback URL shown here as a Web redirect URI.",
+    "at": "app/Services/Mailer/Providers/config.php:402"
+   },
+   {
+    "text": "Under API permissions, add Microsoft Graph delegated permissions Mail.Send and Mail.Send.Shared. Under Certificates & secrets, create a client secret and copy its Value, not the Secret ID.",
+    "at": "app/Services/Mailer/Providers/config.php:403"
+   },
+   {
+    "text": "Paste the client ID and secret Value, click Authenticate with Office365, then paste the code into Access Token and save.",
+    "at": "app/Services/Mailer/Providers/config.php:404"
+   }
+  ]
+ },
+ "guide": {
+  "url": "https://fluentsmtp.com/docs/setup-outlook-with-fluentsmtp/",
+  "at": "app/Services/Mailer/Providers/config.php:399"
+ },
+ "settings_saved": [
+  "sender_name",
+  "sender_email",
+  "force_from_name",
+  "return_path",
+  "key_store",
+  "client_id",
+  "client_secret",
+  "tenant_id",
+  "auth_token",
+  "access_token",
+  "refresh_token"
+ ],
+ "options_at": "app/Services/Mailer/Providers/config.php:408",
+ "regions": null,
+ "additional_senders": {
+  "supported": false
+ },
+ "recommended": null,
+ "form": {
+  "screen": "cmp:Modules/Settings/Partials/Providers/Outlook.vue",
+  "fields": [
+   {
+    "label": "Outlook / Office365 API Settings",
+    "kind": "heading",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/Outlook.vue:3"
+   },
+   {
+    "label": "Store in Database",
+    "kind": "radio",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/Outlook.vue:5"
+   },
+   {
+    "label": "Store in wp-config.php",
+    "kind": "radio",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/Outlook.vue:6"
+   },
+   {
+    "label": "Application Client ID",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/Outlook.vue:13"
+   },
+   {
+    "label": "Application Client Secret",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/Outlook.vue:35"
+   },
+   {
+    "label": "Disable Encryption for Application Client Secret (Not Recommended)",
+    "kind": "checkbox",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/Outlook.vue:50"
+   },
+   {
+    "label": "Your Application Client Secret will be stored as readable text in the database. Only turn this on if a security plugin on this site rotates the WordPress SALT keys, which would otherwise invalidate the encrypted value.",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/Outlook.vue:54"
+   },
+   {
+    "label": "Copy the snippet below, replace the stars with your own credentials, and paste it into your site's wp-config.php file.",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/Outlook.vue:64"
+   },
+   {
+    "label": "Directory (tenant) ID",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/Outlook.vue:76"
+   },
+   {
+    "label": "Optional",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/Outlook.vue:77"
+   },
+   {
+    "label": "Leave empty unless your Entra app registration is single-tenant. Paste the Directory (tenant) ID from the app overview page, or a verified domain such as contoso.onmicrosoft.com. Use organizations to allow any work or school account but no personal Microsoft accounts, or consumers if the app registration only allows personal Microsoft accounts such as outlook.com or hotmail.com.",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/Outlook.vue:86"
+   },
+   {
+    "label": "Changing this requires authenticating with Office365 again.",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/Outlook.vue:89"
+   },
+   {
+    "label": "App Callback URL (paste this into your Microsoft app)",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/Outlook.vue:94"
+   },
+   {
+    "label": "Access Token",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/Outlook.vue:111"
+   },
+   {
+    "label": "Send a test email to confirm the connection works.",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/Outlook.vue:118"
+   }
+  ]
+ }
+}

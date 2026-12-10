@@ -1,0 +1,113 @@
+{
+ "key": "mailgun",
+ "title": "Mailgun",
+ "also_called": [],
+ "at": "app/Services/Mailer/Providers/config.php:158",
+ "title_at": "app/Services/Mailer/Providers/config.php:160",
+ "get_keys": {
+  "heading_at": "app/Services/Mailer/Providers/config.php:163",
+  "steps": [
+   {
+    "text": "Add and verify your sending domain under Domains.",
+    "at": "app/Services/Mailer/Providers/config.php:167"
+   },
+   {
+    "text": "Enter the domain exactly as Mailgun lists it, such as mg.example.com.",
+    "at": "app/Services/Mailer/Providers/config.php:168"
+   },
+   {
+    "text": "Create a sending key for that domain (Domains → your domain → Sending keys), or an API key under API Security.",
+    "at": "app/Services/Mailer/Providers/config.php:169"
+   },
+   {
+    "text": "Pick the region, US or EU, that your domain is in.",
+    "at": "app/Services/Mailer/Providers/config.php:170"
+   }
+  ]
+ },
+ "guide": {
+  "url": "https://fluentsmtp.com/docs/configure-mailgun-in-fluent-smtp-to-send-emails/",
+  "at": "app/Services/Mailer/Providers/config.php:165"
+ },
+ "settings_saved": [
+  "sender_name",
+  "sender_email",
+  "force_from_name",
+  "return_path",
+  "api_key",
+  "domain_name",
+  "key_store",
+  "region"
+ ],
+ "options_at": "app/Services/Mailer/Providers/config.php:174",
+ "regions": null,
+ "additional_senders": {
+  "supported": false
+ },
+ "recommended": null,
+ "form": {
+  "screen": "cmp:Modules/Settings/Partials/Providers/MailGun.vue",
+  "fields": [
+   {
+    "label": "Mailgun API Settings",
+    "kind": "heading",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/MailGun.vue:3"
+   },
+   {
+    "label": "Store in Database",
+    "kind": "radio",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/MailGun.vue:5"
+   },
+   {
+    "label": "Store in wp-config.php",
+    "kind": "radio",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/MailGun.vue:6"
+   },
+   {
+    "label": "Private API Key",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/MailGun.vue:13"
+   },
+   {
+    "label": "Domain Name",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/MailGun.vue:28"
+   },
+   {
+    "label": "Find your sending domain in Mailgun:",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/MailGun.vue:35"
+   },
+   {
+    "label": "Disable Encryption for API Key (Not Recommended)",
+    "kind": "checkbox",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/MailGun.vue:46"
+   },
+   {
+    "label": "Your API key will be stored as readable text in the database. Only turn this on if a security plugin on this site rotates the WordPress SALT keys, which would otherwise invalidate the encrypted value.",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/MailGun.vue:50"
+   },
+   {
+    "label": "Copy the snippet below, replace the stars with your own credentials, and paste it into your site's wp-config.php file.",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/MailGun.vue:59"
+   },
+   {
+    "label": "Select Region",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/MailGun.vue:70"
+   },
+   {
+    "label": "US",
+    "kind": "radio",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/MailGun.vue:72"
+   },
+   {
+    "label": "EU",
+    "kind": "radio",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/MailGun.vue:73"
+   }
+  ]
+ }
+}

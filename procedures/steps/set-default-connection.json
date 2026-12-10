@@ -1,0 +1,46 @@
+{
+ "id": "set-default-connection",
+ "goal": "Choose which connection sends most email (Default)",
+ "note": "Mail sent from another connection's own From address still goes through that connection.",
+ "requires": [
+  "FSM-CONN-1"
+ ],
+ "aliases": [
+  "make default",
+  "primary connection"
+ ],
+ "steps": [
+  {
+   "n": 1,
+   "do": "In the WordPress sidebar, go to Settings → FluentSMTP",
+   "label": "FluentSMTP",
+   "screen": "wp_admin_menu",
+   "route": null,
+   "source": "app/Hooks/Handlers/AdminMenuHandler.php:146"
+  },
+  {
+   "n": 2,
+   "do": "Click Settings in the FluentSMTP top bar",
+   "label": "Settings",
+   "screen": "cmp:Application.vue",
+   "route": null,
+   "source": "resources/admin/Application.vue:118"
+  },
+  {
+   "n": 3,
+   "do": "Open the row's Actions menu",
+   "label": "Actions",
+   "screen": "cmp:Modules/Settings/Connections.vue",
+   "route": null,
+   "source": "resources/admin/Modules/Settings/Connections.vue:159"
+  },
+  {
+   "n": 4,
+   "do": "Click Set as Default",
+   "label": "Set as Default",
+   "screen": "cmp:Modules/Settings/Connections.vue",
+   "route": null,
+   "source": "resources/admin/Modules/Settings/Connections.vue:170"
+  }
+ ]
+}

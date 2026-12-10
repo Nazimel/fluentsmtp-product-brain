@@ -1,0 +1,54 @@
+{
+ "id": "find-failed-emails",
+ "goal": "Find emails that failed to send",
+ "note": null,
+ "requires": [
+  "FSM-LOG-3"
+ ],
+ "aliases": [
+  "find failed",
+  "email errors"
+ ],
+ "steps": [
+  {
+   "n": 1,
+   "do": "Go to Settings → FluentSMTP",
+   "label": "FluentSMTP",
+   "screen": "wp_admin_menu",
+   "route": null,
+   "source": "app/Hooks/Handlers/AdminMenuHandler.php:146"
+  },
+  {
+   "n": 2,
+   "do": "Click Email Logs",
+   "label": "Email Logs",
+   "screen": "cmp:Application.vue",
+   "route": null,
+   "source": "resources/admin/Application.vue:119"
+  },
+  {
+   "n": 3,
+   "do": "Choose Failed",
+   "label": "Failed",
+   "screen": "cmp:Modules/Logger/LogFilter.vue",
+   "route": null,
+   "source": "resources/admin/Modules/Logger/LogFilter.vue:15"
+  },
+  {
+   "n": 4,
+   "do": "Optionally set a Date range",
+   "label": "Date range",
+   "screen": "cmp:Modules/Logger/LogFilter.vue",
+   "route": null,
+   "source": "resources/admin/Modules/Logger/LogFilter.vue:27"
+  },
+  {
+   "n": 5,
+   "do": "Click View on an email to see Why it failed",
+   "label": "View",
+   "screen": "cmp:Modules/Logger/Logs.vue",
+   "route": null,
+   "source": "resources/admin/Modules/Logger/Logs.vue:156"
+  }
+ ]
+}

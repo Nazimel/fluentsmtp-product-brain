@@ -1,0 +1,147 @@
+{
+ "key": "smtp",
+ "title": "SMTP Server",
+ "also_called": [
+  "other SMTP",
+  "any host"
+ ],
+ "at": "app/Services/Mailer/Providers/config.php:55",
+ "title_at": "app/Services/Mailer/Providers/config.php:57",
+ "get_keys": {
+  "heading_at": "app/Services/Mailer/Providers/config.php:60",
+  "steps": [
+   {
+    "text": "Look up the SMTP host, port and sign-in details in your email host's help pages or dashboard.",
+    "at": "app/Services/Mailer/Providers/config.php:64"
+   },
+   {
+    "text": "Use port 587 with TLS, or port 465 with SSL, unless your host says otherwise.",
+    "at": "app/Services/Mailer/Providers/config.php:65"
+   },
+   {
+    "text": "The username is often the full email address of the mailbox. Use an app password if your host uses 2-step sign-in.",
+    "at": "app/Services/Mailer/Providers/config.php:66"
+   }
+  ]
+ },
+ "guide": {
+  "url": "https://fluentsmtp.com/docs/set-up-fluent-smtp-with-any-host-or-mailer/",
+  "at": "app/Services/Mailer/Providers/config.php:62"
+ },
+ "settings_saved": [
+  "sender_name",
+  "sender_email",
+  "force_from_name",
+  "force_from_email",
+  "return_path",
+  "host",
+  "port",
+  "auth",
+  "username",
+  "password",
+  "auto_tls",
+  "encryption",
+  "key_store"
+ ],
+ "options_at": "app/Services/Mailer/Providers/config.php:72",
+ "regions": null,
+ "additional_senders": {
+  "supported": false
+ },
+ "recommended": null,
+ "form": {
+  "screen": "cmp:Modules/Settings/Partials/Providers/Smtp.vue",
+  "fields": [
+   {
+    "label": "SMTP Server Settings",
+    "kind": "heading",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/Smtp.vue:3"
+   },
+   {
+    "label": "SMTP Host",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/Smtp.vue:8"
+   },
+   {
+    "label": "SMTP Port",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/Smtp.vue:17"
+   },
+   {
+    "label": "Encryption",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/Smtp.vue:30"
+   },
+   {
+    "label": "None",
+    "kind": "radio",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/Smtp.vue:36"
+   },
+   {
+    "label": "SSL",
+    "kind": "radio",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/Smtp.vue:37"
+   },
+   {
+    "label": "TLS",
+    "kind": "radio",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/Smtp.vue:38"
+   },
+   {
+    "label": "Use Auto TLS",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/Smtp.vue:55"
+   },
+   {
+    "label": "TLS is used automatically when the server supports it. A few servers do not handle it well and need this turned off.",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/Smtp.vue:66"
+   },
+   {
+    "label": "Authentication",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/Smtp.vue:76"
+   },
+   {
+    "label": "Turn this on to send a username and password to the SMTP server. Most servers require it.",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/Smtp.vue:87"
+   },
+   {
+    "label": "Store in Database",
+    "kind": "radio",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/Smtp.vue:95"
+   },
+   {
+    "label": "Store in wp-config.php",
+    "kind": "radio",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/Smtp.vue:96"
+   },
+   {
+    "label": "SMTP Username",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/Smtp.vue:103"
+   },
+   {
+    "label": "SMTP Password",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/Smtp.vue:120"
+   },
+   {
+    "label": "Disable Encryption for SMTP Password (Not Recommended)",
+    "kind": "checkbox",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/Smtp.vue:136"
+   },
+   {
+    "label": "Your SMTP password will be stored as readable text in the database. Only turn this on if a security plugin on this site rotates the WordPress SALT keys, which would otherwise invalidate the encrypted value.",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/Smtp.vue:140"
+   },
+   {
+    "label": "Copy the snippet below, replace the stars with your own credentials, and paste it into your site's wp-config.php file.",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/Smtp.vue:149"
+   }
+  ]
+ }
+}

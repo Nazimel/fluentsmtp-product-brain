@@ -1,0 +1,87 @@
+{
+ "key": "cloudflare",
+ "title": "Cloudflare Email",
+ "also_called": [],
+ "at": "app/Services/Mailer/Providers/config.php:430",
+ "title_at": "app/Services/Mailer/Providers/config.php:432",
+ "get_keys": {
+  "heading_at": "app/Services/Mailer/Providers/config.php:435",
+  "steps": [
+   {
+    "text": "In Compute → Email Service → Email Sending, onboard your sending domain. It must use Cloudflare DNS.",
+    "at": "app/Services/Mailer/Providers/config.php:439"
+   },
+   {
+    "text": "Open Create a Cloudflare API token. It opens the token form with Email Sending Write filled in: pick the account, keep Entire Account, and create it.",
+    "at": "app/Services/Mailer/Providers/config.php:440"
+   },
+   {
+    "text": "Paste the token and the Account ID of the same account. In the dashboard, press Ctrl/Cmd+K and search Copy account ID.",
+    "at": "app/Services/Mailer/Providers/config.php:441"
+   }
+  ]
+ },
+ "guide": {
+  "url": "https://fluentsmtp.com/docs/configure-cloudflare-email-in-fluent-smtp/",
+  "at": "app/Services/Mailer/Providers/config.php:437"
+ },
+ "settings_saved": [
+  "sender_name",
+  "sender_email",
+  "force_from_name",
+  "api_key",
+  "account_id",
+  "key_store"
+ ],
+ "options_at": "app/Services/Mailer/Providers/config.php:445",
+ "regions": null,
+ "additional_senders": {
+  "supported": false
+ },
+ "recommended": null,
+ "form": {
+  "screen": "cmp:Modules/Settings/Partials/Providers/Cloudflare.vue",
+  "fields": [
+   {
+    "label": "Cloudflare Email API Settings",
+    "kind": "heading",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/Cloudflare.vue:3"
+   },
+   {
+    "label": "Store in Database",
+    "kind": "radio",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/Cloudflare.vue:6"
+   },
+   {
+    "label": "Store in wp-config.php",
+    "kind": "radio",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/Cloudflare.vue:7"
+   },
+   {
+    "label": "API Token",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/Cloudflare.vue:13"
+   },
+   {
+    "label": "Disable Encryption for API Token (Not Recommended)",
+    "kind": "checkbox",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/Cloudflare.vue:25"
+   },
+   {
+    "label": "Your API token will be stored as readable text in the database. Only turn this on if a security plugin on this site rotates the WordPress SALT keys, which would otherwise invalidate the encrypted value.",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/Cloudflare.vue:29"
+   },
+   {
+    "label": "Copy the snippet below, replace the stars with your own credentials, and paste it into your site's wp-config.php file.",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/Cloudflare.vue:37"
+   },
+   {
+    "label": "Cloudflare Account ID",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/Cloudflare.vue:46"
+   }
+  ]
+ }
+}

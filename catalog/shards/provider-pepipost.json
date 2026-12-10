@@ -1,0 +1,83 @@
+{
+ "key": "pepipost",
+ "title": "Netcore Email API, formerly Pepipost",
+ "also_called": [
+  "Netcore"
+ ],
+ "at": "app/Services/Mailer/Providers/config.php:261",
+ "title_at": "app/Services/Mailer/Providers/config.php:263",
+ "get_keys": {
+  "heading_at": "app/Services/Mailer/Providers/config.php:266",
+  "steps": [
+   {
+    "text": "Add and verify your sending domain in Netcore Email.",
+    "at": "app/Services/Mailer/Providers/config.php:270"
+   },
+   {
+    "text": "Go to Settings → Integrations → API and generate a key with Send email permission. It is shown only once.",
+    "at": "app/Services/Mailer/Providers/config.php:271"
+   },
+   {
+    "text": "Paste it here and save. A new key can take 20 minutes to work.",
+    "at": "app/Services/Mailer/Providers/config.php:272"
+   }
+  ]
+ },
+ "guide": {
+  "url": "https://fluentsmtp.com/docs/set-up-the-pepipost-mailer-in-fluent-smtp/",
+  "at": "app/Services/Mailer/Providers/config.php:268"
+ },
+ "settings_saved": [
+  "sender_name",
+  "sender_email",
+  "force_from_name",
+  "api_key",
+  "key_store"
+ ],
+ "options_at": "app/Services/Mailer/Providers/config.php:276",
+ "regions": null,
+ "additional_senders": {
+  "supported": false
+ },
+ "recommended": null,
+ "form": {
+  "screen": "cmp:Modules/Settings/Partials/Providers/PepiPost.vue",
+  "fields": [
+   {
+    "label": "Pepipost API Settings",
+    "kind": "heading",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/PepiPost.vue:3"
+   },
+   {
+    "label": "Store in Database",
+    "kind": "radio",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/PepiPost.vue:5"
+   },
+   {
+    "label": "Store in wp-config.php",
+    "kind": "radio",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/PepiPost.vue:6"
+   },
+   {
+    "label": "API Key",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/PepiPost.vue:13"
+   },
+   {
+    "label": "Disable Encryption for API Key (Not Recommended)",
+    "kind": "checkbox",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/PepiPost.vue:25"
+   },
+   {
+    "label": "Your API key will be stored as readable text in the database. Only turn this on if a security plugin on this site rotates the WordPress SALT keys, which would otherwise invalidate the encrypted value.",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/PepiPost.vue:29"
+   },
+   {
+    "label": "Copy the snippet below, replace the stars with your own credentials, and paste it into your site's wp-config.php file.",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/PepiPost.vue:39"
+   }
+  ]
+ }
+}

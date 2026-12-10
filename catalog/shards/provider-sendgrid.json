@@ -1,0 +1,102 @@
+{
+ "key": "sendgrid",
+ "title": "SendGrid",
+ "also_called": [],
+ "at": "app/Services/Mailer/Providers/config.php:186",
+ "title_at": "app/Services/Mailer/Providers/config.php:188",
+ "get_keys": {
+  "heading_at": "app/Services/Mailer/Providers/config.php:191",
+  "steps": [
+   {
+    "text": "Authenticate your sending domain under Settings → Sender Authentication.",
+    "at": "app/Services/Mailer/Providers/config.php:195"
+   },
+   {
+    "text": "Create an API key with Mail Send permission. It needs nothing else.",
+    "at": "app/Services/Mailer/Providers/config.php:196"
+   },
+   {
+    "text": "Pick EU as the API region only if your account uses EU data residency. Then paste the key and save.",
+    "at": "app/Services/Mailer/Providers/config.php:197"
+   }
+  ]
+ },
+ "guide": {
+  "url": "https://fluentsmtp.com/docs/set-up-the-sendgrid-driver-in-fluent-smtp/",
+  "at": "app/Services/Mailer/Providers/config.php:193"
+ },
+ "settings_saved": [
+  "sender_name",
+  "sender_email",
+  "force_from_name",
+  "api_key",
+  "key_store",
+  "region"
+ ],
+ "options_at": "app/Services/Mailer/Providers/config.php:201",
+ "regions": null,
+ "additional_senders": {
+  "supported": false
+ },
+ "recommended": null,
+ "form": {
+  "screen": "cmp:Modules/Settings/Partials/Providers/SendGrid.vue",
+  "fields": [
+   {
+    "label": "SendGrid API Settings",
+    "kind": "heading",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/SendGrid.vue:3"
+   },
+   {
+    "label": "Store in Database",
+    "kind": "radio",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/SendGrid.vue:5"
+   },
+   {
+    "label": "Store in wp-config.php",
+    "kind": "radio",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/SendGrid.vue:6"
+   },
+   {
+    "label": "API Key",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/SendGrid.vue:12"
+   },
+   {
+    "label": "Disable Encryption for API Key (Not Recommended)",
+    "kind": "checkbox",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/SendGrid.vue:24"
+   },
+   {
+    "label": "Your API key will be stored as readable text in the database. Only turn this on if a security plugin on this site rotates the WordPress SALT keys, which would otherwise invalidate the encrypted value.",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/SendGrid.vue:28"
+   },
+   {
+    "label": "Copy the snippet below, replace the stars with your own credentials, and paste it into your site's wp-config.php file.",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/SendGrid.vue:37"
+   },
+   {
+    "label": "API Region",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/SendGrid.vue:46"
+   },
+   {
+    "label": "Global (api.sendgrid.com)",
+    "kind": "option",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/SendGrid.vue:48"
+   },
+   {
+    "label": "EU (api.eu.sendgrid.com)",
+    "kind": "option",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/SendGrid.vue:49"
+   },
+   {
+    "label": "Choose EU if your SendGrid account or subuser uses EU data residency. SendGrid refuses those accounts on the global API with \"not authorized to send mail based on their regional attribute\".",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/SendGrid.vue:52"
+   }
+  ]
+ }
+}

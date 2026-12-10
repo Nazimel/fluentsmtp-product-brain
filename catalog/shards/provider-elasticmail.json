@@ -1,0 +1,102 @@
+{
+ "key": "elasticmail",
+ "title": "Elastic Email",
+ "also_called": [],
+ "at": "app/Services/Mailer/Providers/config.php:313",
+ "title_at": "app/Services/Mailer/Providers/config.php:315",
+ "get_keys": {
+  "heading_at": "app/Services/Mailer/Providers/config.php:318",
+  "steps": [
+   {
+    "text": "Add and verify your sending domain in Elastic Email.",
+    "at": "app/Services/Mailer/Providers/config.php:322"
+   },
+   {
+    "text": "In Settings → API, create a key with custom permissions to send email (Send Http) and to view the account. It is shown only once.",
+    "at": "app/Services/Mailer/Providers/config.php:323"
+   },
+   {
+    "text": "Paste it here and save.",
+    "at": "app/Services/Mailer/Providers/config.php:324"
+   }
+  ]
+ },
+ "guide": {
+  "url": "https://fluentsmtp.com/docs/configure-elastic-email-in-fluent-smtp/",
+  "at": "app/Services/Mailer/Providers/config.php:320"
+ },
+ "settings_saved": [
+  "sender_name",
+  "sender_email",
+  "force_from_name",
+  "api_key",
+  "mail_type",
+  "key_store"
+ ],
+ "options_at": "app/Services/Mailer/Providers/config.php:328",
+ "regions": null,
+ "additional_senders": {
+  "supported": false
+ },
+ "recommended": null,
+ "form": {
+  "screen": "cmp:Modules/Settings/Partials/Providers/ElasticMail.vue",
+  "fields": [
+   {
+    "label": "Elastic Email API Settings",
+    "kind": "heading",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/ElasticMail.vue:3"
+   },
+   {
+    "label": "Store in Database",
+    "kind": "radio",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/ElasticMail.vue:5"
+   },
+   {
+    "label": "Store in wp-config.php",
+    "kind": "radio",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/ElasticMail.vue:6"
+   },
+   {
+    "label": "API Key",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/ElasticMail.vue:12"
+   },
+   {
+    "label": "Disable Encryption for API Key (Not Recommended)",
+    "kind": "checkbox",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/ElasticMail.vue:23"
+   },
+   {
+    "label": "Your API key will be stored as readable text in the database. Only turn this on if a security plugin on this site rotates the WordPress SALT keys, which would otherwise invalidate the encrypted value.",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/ElasticMail.vue:27"
+   },
+   {
+    "label": "Copy the snippet below, replace the stars with your own credentials, and paste it into your site's wp-config.php file.",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/ElasticMail.vue:35"
+   },
+   {
+    "label": "Email Type",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/ElasticMail.vue:46"
+   },
+   {
+    "label": "Transactional",
+    "kind": "radio",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/ElasticMail.vue:50"
+   },
+   {
+    "label": "Marketing",
+    "kind": "radio",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/ElasticMail.vue:51"
+   },
+   {
+    "label": "Marketing emails get an unsubscribe link from Elastic Email, and every recipient, CC and BCC included, gets a copy of their own. Emails with their own List-Unsubscribe header, such as newsletters, are always sent as marketing.",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/ElasticMail.vue:54"
+   }
+  ]
+ }
+}

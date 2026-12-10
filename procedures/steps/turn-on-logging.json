@@ -1,0 +1,56 @@
+{
+ "id": "turn-on-logging",
+ "goal": "Turn on email logging and choose how long logs are kept",
+ "note": null,
+ "requires": [
+  "FSM-LOG-1",
+  "FSM-LOG-2"
+ ],
+ "aliases": [
+  "enable logging",
+  "keep logs",
+  "how long logs kept"
+ ],
+ "steps": [
+  {
+   "n": 1,
+   "do": "In the WordPress sidebar, go to Settings → FluentSMTP",
+   "label": "FluentSMTP",
+   "screen": "wp_admin_menu",
+   "route": null,
+   "source": "app/Hooks/Handlers/AdminMenuHandler.php:146"
+  },
+  {
+   "n": 2,
+   "do": "Click Settings in the FluentSMTP top bar",
+   "label": "Settings",
+   "screen": "cmp:Application.vue",
+   "route": null,
+   "source": "resources/admin/Application.vue:118"
+  },
+  {
+   "n": 3,
+   "do": "Under General Settings, switch on Log Emails",
+   "label": "Log Emails",
+   "screen": "cmp:Modules/Settings/_GeneralSettings.vue",
+   "route": null,
+   "source": "resources/admin/Modules/Settings/_GeneralSettings.vue:16"
+  },
+  {
+   "n": 4,
+   "do": "Pick a period under Delete Logs",
+   "label": "Delete Logs",
+   "screen": "cmp:Modules/Settings/_GeneralSettings.vue",
+   "route": null,
+   "source": "resources/admin/Modules/Settings/_GeneralSettings.vue:39"
+  },
+  {
+   "n": 5,
+   "do": "Click Save Settings",
+   "label": "Save Settings",
+   "screen": "cmp:Modules/Settings/_GeneralSettings.vue",
+   "route": null,
+   "source": "resources/admin/Modules/Settings/_GeneralSettings.vue:89"
+  }
+ ]
+}

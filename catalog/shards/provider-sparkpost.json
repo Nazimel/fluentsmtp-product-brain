@@ -1,0 +1,123 @@
+{
+ "key": "sparkpost",
+ "title": "SparkPost",
+ "also_called": [],
+ "at": "app/Services/Mailer/Providers/config.php:235",
+ "title_at": "app/Services/Mailer/Providers/config.php:237",
+ "get_keys": {
+  "heading_at": "app/Services/Mailer/Providers/config.php:240",
+  "steps": [
+   {
+    "text": "Add and verify a sending domain in SparkPost.",
+    "at": "app/Services/Mailer/Providers/config.php:244"
+   },
+   {
+    "text": "Create an API key with Transmissions: Read/Write permission, at app.sparkpost.com, or app.eu.sparkpost.com for an EU account.",
+    "at": "app/Services/Mailer/Providers/config.php:245"
+   },
+   {
+    "text": "Pick the Account Region your SparkPost account was created in, US or EU, then paste the key and save.",
+    "at": "app/Services/Mailer/Providers/config.php:246"
+   }
+  ]
+ },
+ "guide": {
+  "url": "https://fluentsmtp.com/docs/configure-sparkpost-in-fluent-smtp-to-send-emails/",
+  "at": "app/Services/Mailer/Providers/config.php:242"
+ },
+ "settings_saved": [
+  "sender_name",
+  "sender_email",
+  "force_from_name",
+  "api_key",
+  "mail_type",
+  "region",
+  "key_store"
+ ],
+ "options_at": "app/Services/Mailer/Providers/config.php:250",
+ "regions": null,
+ "additional_senders": {
+  "supported": false
+ },
+ "recommended": null,
+ "form": {
+  "screen": "cmp:Modules/Settings/Partials/Providers/SparkPost.vue",
+  "fields": [
+   {
+    "label": "SparkPost API Settings",
+    "kind": "heading",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/SparkPost.vue:3"
+   },
+   {
+    "label": "Store in Database",
+    "kind": "radio",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/SparkPost.vue:5"
+   },
+   {
+    "label": "Store in wp-config.php",
+    "kind": "radio",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/SparkPost.vue:6"
+   },
+   {
+    "label": "API Key",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/SparkPost.vue:12"
+   },
+   {
+    "label": "Disable Encryption for API Key (Not Recommended)",
+    "kind": "checkbox",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/SparkPost.vue:25"
+   },
+   {
+    "label": "Your API key will be stored as readable text in the database. Only turn this on if a security plugin on this site rotates the WordPress SALT keys, which would otherwise invalidate the encrypted value.",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/SparkPost.vue:29"
+   },
+   {
+    "label": "Copy the snippet below, replace the stars with your own credentials, and paste it into your site's wp-config.php file.",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/SparkPost.vue:37"
+   },
+   {
+    "label": "Account Region",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/SparkPost.vue:45"
+   },
+   {
+    "label": "US (app.sparkpost.com)",
+    "kind": "option",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/SparkPost.vue:47"
+   },
+   {
+    "label": "EU (app.eu.sparkpost.com)",
+    "kind": "option",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/SparkPost.vue:48"
+   },
+   {
+    "label": "Pick the region your SparkPost account was created in. US and EU are separate accounts, and an EU API key works only with EU.",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/SparkPost.vue:51"
+   },
+   {
+    "label": "Email Type",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/SparkPost.vue:57"
+   },
+   {
+    "label": "Transactional",
+    "kind": "radio",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/SparkPost.vue:59"
+   },
+   {
+    "label": "Marketing",
+    "kind": "radio",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/SparkPost.vue:60"
+   },
+   {
+    "label": "Transactional mail, such as password resets, gets no SparkPost unsubscribe link. Emails with their own List-Unsubscribe header, such as newsletters, are always sent as marketing.",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/SparkPost.vue:63"
+   }
+  ]
+ }
+}

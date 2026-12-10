@@ -1,0 +1,146 @@
+{
+ "exhaustive": true,
+ "count": 15,
+ "providers": [
+  {
+   "key": "tosend",
+   "title": "toSend",
+   "also_called": [],
+   "at": "app/Services/Mailer/Providers/config.php:7",
+   "additional_senders": true,
+   "recommended": true
+  },
+  {
+   "key": "smtp",
+   "title": "SMTP Server",
+   "also_called": [
+    "other SMTP",
+    "any host"
+   ],
+   "at": "app/Services/Mailer/Providers/config.php:55",
+   "additional_senders": false,
+   "recommended": false
+  },
+  {
+   "key": "ses",
+   "title": "Amazon SES",
+   "also_called": [
+    "AWS",
+    "SES"
+   ],
+   "at": "app/Services/Mailer/Providers/config.php:89",
+   "additional_senders": true,
+   "recommended": false
+  },
+  {
+   "key": "mailgun",
+   "title": "Mailgun",
+   "also_called": [],
+   "at": "app/Services/Mailer/Providers/config.php:158",
+   "additional_senders": false,
+   "recommended": false
+  },
+  {
+   "key": "sendgrid",
+   "title": "SendGrid",
+   "also_called": [],
+   "at": "app/Services/Mailer/Providers/config.php:186",
+   "additional_senders": false,
+   "recommended": false
+  },
+  {
+   "key": "sendinblue",
+   "title": "Sendinblue",
+   "also_called": [
+    "Brevo"
+   ],
+   "at": "app/Services/Mailer/Providers/config.php:211",
+   "additional_senders": false,
+   "recommended": false
+  },
+  {
+   "key": "sparkpost",
+   "title": "SparkPost",
+   "also_called": [],
+   "at": "app/Services/Mailer/Providers/config.php:235",
+   "additional_senders": false,
+   "recommended": false
+  },
+  {
+   "key": "pepipost",
+   "title": "Netcore Email API, formerly Pepipost",
+   "also_called": [
+    "Netcore"
+   ],
+   "at": "app/Services/Mailer/Providers/config.php:261",
+   "additional_senders": false,
+   "recommended": false
+  },
+  {
+   "key": "postmark",
+   "title": "Postmark",
+   "also_called": [],
+   "at": "app/Services/Mailer/Providers/config.php:285",
+   "additional_senders": false,
+   "recommended": false
+  },
+  {
+   "key": "elasticmail",
+   "title": "Elastic Email",
+   "also_called": [],
+   "at": "app/Services/Mailer/Providers/config.php:313",
+   "additional_senders": false,
+   "recommended": false
+  },
+  {
+   "key": "smtp2go",
+   "title": "SMTP2GO",
+   "also_called": [],
+   "at": "app/Services/Mailer/Providers/config.php:338",
+   "additional_senders": false,
+   "recommended": false
+  },
+  {
+   "key": "gmail",
+   "title": "Gmail or Google Workspace",
+   "also_called": [
+    "Google",
+    "G Suite"
+   ],
+   "at": "app/Services/Mailer/Providers/config.php:362",
+   "additional_senders": false,
+   "recommended": false
+  },
+  {
+   "key": "outlook",
+   "title": "Outlook or Office 365",
+   "also_called": [
+    "Microsoft 365",
+    "Office 365",
+    "Hotmail"
+   ],
+   "at": "app/Services/Mailer/Providers/config.php:392",
+   "additional_senders": false,
+   "recommended": false
+  },
+  {
+   "key": "cloudflare",
+   "title": "Cloudflare Email",
+   "also_called": [],
+   "at": "app/Services/Mailer/Providers/config.php:430",
+   "additional_senders": false,
+   "recommended": false
+  },
+  {
+   "key": "default",
+   "title": "PHP mail()",
+   "also_called": [
+    "PHP mail",
+    "default mail"
+   ],
+   "at": "app/Services/Mailer/Providers/config.php:454",
+   "additional_senders": false,
+   "recommended": false
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "id": "summary-email",
+ "goal": "Get a regular summary email",
+ "note": null,
+ "requires": [
+  "FSM-ALERT-2"
+ ],
+ "aliases": [
+  "set up summary",
+  "email summary"
+ ],
+ "steps": [
+  {
+   "n": 1,
+   "do": "Go to Settings → FluentSMTP",
+   "label": "FluentSMTP",
+   "screen": "wp_admin_menu",
+   "route": null,
+   "source": "app/Hooks/Handlers/AdminMenuHandler.php:146"
+  },
+  {
+   "n": 2,
+   "do": "Click Alerts",
+   "label": "Alerts",
+   "screen": "cmp:Application.vue",
+   "route": null,
+   "source": "resources/admin/Application.vue:120"
+  },
+  {
+   "n": 3,
+   "do": "Switch on Enable Email Summary",
+   "label": "Enable Email Summary",
+   "screen": "cmp:Modules/NotificationSettings/_EmailSummaryForm.vue",
+   "route": null,
+   "source": "resources/admin/Modules/NotificationSettings/_EmailSummaryForm.vue:15"
+  },
+  {
+   "n": 4,
+   "do": "Enter addresses under Send To",
+   "label": "Send To",
+   "screen": "cmp:Modules/NotificationSettings/_EmailSummaryForm.vue",
+   "route": null,
+   "source": "resources/admin/Modules/NotificationSettings/_EmailSummaryForm.vue:23"
+  },
+  {
+   "n": 5,
+   "do": "Tick the days under Send On",
+   "label": "Send On",
+   "screen": "cmp:Modules/NotificationSettings/_EmailSummaryForm.vue",
+   "route": null,
+   "source": "resources/admin/Modules/NotificationSettings/_EmailSummaryForm.vue:40"
+  },
+  {
+   "n": 6,
+   "do": "Click Save Settings",
+   "label": "Save Settings",
+   "screen": "cmp:Modules/NotificationSettings/_EmailSummaryForm.vue",
+   "route": null,
+   "source": "resources/admin/Modules/NotificationSettings/_EmailSummaryForm.vue:54"
+  }
+ ]
+}

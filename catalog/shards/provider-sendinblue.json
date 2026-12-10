@@ -1,0 +1,83 @@
+{
+ "key": "sendinblue",
+ "title": "Sendinblue",
+ "also_called": [
+  "Brevo"
+ ],
+ "at": "app/Services/Mailer/Providers/config.php:211",
+ "title_at": "app/Services/Mailer/Providers/config.php:213",
+ "get_keys": {
+  "heading_at": "app/Services/Mailer/Providers/config.php:216",
+  "steps": [
+   {
+    "text": "Add and authenticate your sending domain in Brevo.",
+    "at": "app/Services/Mailer/Providers/config.php:220"
+   },
+   {
+    "text": "Create an API key under Settings → SMTP & API. An SMTP key will not work here.",
+    "at": "app/Services/Mailer/Providers/config.php:221"
+   },
+   {
+    "text": "Paste it here and save. If Brevo blocks the request, add your server's IP under Settings → Security → Authorized IPs.",
+    "at": "app/Services/Mailer/Providers/config.php:222"
+   }
+  ]
+ },
+ "guide": {
+  "url": "https://fluentsmtp.com/docs/setting-up-sendinblue-mailer-in-fluent-smtp/",
+  "at": "app/Services/Mailer/Providers/config.php:218"
+ },
+ "settings_saved": [
+  "sender_name",
+  "sender_email",
+  "force_from_name",
+  "api_key",
+  "key_store"
+ ],
+ "options_at": "app/Services/Mailer/Providers/config.php:226",
+ "regions": null,
+ "additional_senders": {
+  "supported": false
+ },
+ "recommended": null,
+ "form": {
+  "screen": "cmp:Modules/Settings/Partials/Providers/SendInBlue.vue",
+  "fields": [
+   {
+    "label": "Sendinblue API Settings",
+    "kind": "heading",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/SendInBlue.vue:3"
+   },
+   {
+    "label": "Store in Database",
+    "kind": "radio",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/SendInBlue.vue:5"
+   },
+   {
+    "label": "Store in wp-config.php",
+    "kind": "radio",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/SendInBlue.vue:6"
+   },
+   {
+    "label": "API Key",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/SendInBlue.vue:12"
+   },
+   {
+    "label": "Disable Encryption for API Key (Not Recommended)",
+    "kind": "checkbox",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/SendInBlue.vue:23"
+   },
+   {
+    "label": "Your API key will be stored as readable text in the database. Only turn this on if a security plugin on this site rotates the WordPress SALT keys, which would otherwise invalidate the encrypted value.",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/SendInBlue.vue:27"
+   },
+   {
+    "label": "Copy the snippet below, replace the stars with your own credentials, and paste it into your site's wp-config.php file.",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/SendInBlue.vue:35"
+   }
+  ]
+ }
+}

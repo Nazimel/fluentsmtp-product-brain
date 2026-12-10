@@ -1,0 +1,123 @@
+{
+ "key": "postmark",
+ "title": "Postmark",
+ "also_called": [],
+ "at": "app/Services/Mailer/Providers/config.php:285",
+ "title_at": "app/Services/Mailer/Providers/config.php:287",
+ "get_keys": {
+  "heading_at": "app/Services/Mailer/Providers/config.php:290",
+  "steps": [
+   {
+    "text": "Add a sender signature, or verify your domain, in Postmark.",
+    "at": "app/Services/Mailer/Providers/config.php:294"
+   },
+   {
+    "text": "Open your server in Servers, then its API Tokens tab.",
+    "at": "app/Services/Mailer/Providers/config.php:295"
+   },
+   {
+    "text": "Copy the Server API token, not the Account token, and paste it here.",
+    "at": "app/Services/Mailer/Providers/config.php:296"
+   },
+   {
+    "text": "Leave Message Stream as outbound unless you made another stream.",
+    "at": "app/Services/Mailer/Providers/config.php:297"
+   }
+  ]
+ },
+ "guide": {
+  "url": "https://fluentsmtp.com/docs/configure-postmark-in-fluent-smtp-to-send-emails/",
+  "at": "app/Services/Mailer/Providers/config.php:292"
+ },
+ "settings_saved": [
+  "sender_name",
+  "sender_email",
+  "force_from_name",
+  "track_opens",
+  "track_links",
+  "api_key",
+  "message_stream",
+  "key_store"
+ ],
+ "options_at": "app/Services/Mailer/Providers/config.php:301",
+ "regions": null,
+ "additional_senders": {
+  "supported": false
+ },
+ "recommended": null,
+ "form": {
+  "screen": "cmp:Modules/Settings/Partials/Providers/PostMark.vue",
+  "fields": [
+   {
+    "label": "Postmark API Settings",
+    "kind": "heading",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/PostMark.vue:3"
+   },
+   {
+    "label": "Store in Database",
+    "kind": "radio",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/PostMark.vue:5"
+   },
+   {
+    "label": "Store in wp-config.php",
+    "kind": "radio",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/PostMark.vue:6"
+   },
+   {
+    "label": "API Key",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/PostMark.vue:12"
+   },
+   {
+    "label": "Disable Encryption for API Key (Not Recommended)",
+    "kind": "checkbox",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/PostMark.vue:24"
+   },
+   {
+    "label": "Your API key will be stored as readable text in the database. Only turn this on if a security plugin on this site rotates the WordPress SALT keys, which would otherwise invalidate the encrypted value.",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/PostMark.vue:28"
+   },
+   {
+    "label": "Copy the snippet below, replace the stars with your own credentials, and paste it into your site's wp-config.php file.",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/PostMark.vue:36"
+   },
+   {
+    "label": "Track Opens",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/PostMark.vue:51"
+   },
+   {
+    "label": "Track opens in Postmark (HTML emails only).",
+    "kind": "checkbox",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/PostMark.vue:57"
+   },
+   {
+    "label": "Adds Postmark's open tracking header to each email.",
+    "kind": "checkbox",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/PostMark.vue:61"
+   },
+   {
+    "label": "Message Stream",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/PostMark.vue:68"
+   },
+   {
+    "label": "Track Links",
+    "kind": "field",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/PostMark.vue:73"
+   },
+   {
+    "label": "Track link clicks in Postmark (HTML emails only).",
+    "kind": "checkbox",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/PostMark.vue:79"
+   },
+   {
+    "label": "Adds Postmark's link tracking header to each email.",
+    "kind": "checkbox",
+    "at": "resources/admin/Modules/Settings/Partials/Providers/PostMark.vue:83"
+   }
+  ]
+ }
+}

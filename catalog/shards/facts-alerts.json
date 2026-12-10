@@ -1,0 +1,43 @@
+{
+ "area": "alerts",
+ "facts": [
+  {
+   "id": "FSM-ALERT-1",
+   "area": "alerts",
+   "statement": "FluentSMTP can message you when an email fails to send, on Slack, Telegram, Discord or Pushover. It recommends activating one channel at a time, and each channel has a Send Test Message button.",
+   "cites": [
+    {
+     "at": "app/Services/TransStrings.php:494",
+     "contains": "'__alerts_hint'"
+    },
+    {
+     "at": "resources/admin/Modules/NotificationSettings/_AlertListTable.vue:62",
+     "contains": "We recommend activating only one notification channel at a time."
+    },
+    {
+     "at": "resources/admin/Modules/NotificationSettings/_ChannelActions.vue:13",
+     "contains": "Send Test Message"
+    }
+   ]
+  },
+  {
+   "id": "FSM-ALERT-2",
+   "area": "alerts",
+   "statement": "The Summary Email sends a report of how many emails were sent or failed and the most frequent subjects, to the addresses you choose, on the weekdays you tick.",
+   "cites": [
+    {
+     "at": "app/Services/TransStrings.php:448",
+     "contains": "'__EMAIL_SUMMARY_INTRO'"
+    },
+    {
+     "at": "resources/admin/Modules/NotificationSettings/_EmailSummaryForm.vue:40",
+     "contains": "$t('Send On')"
+    },
+    {
+     "at": "resources/admin/Modules/NotificationSettings/_EmailSummaryForm.vue:72",
+     "contains": "Mon: this.$t('Monday')"
+    }
+   ]
+  }
+ ]
+}

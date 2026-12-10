@@ -1,0 +1,24 @@
+{
+ "area": "navigation",
+ "facts": [
+  {
+   "id": "FSM-NAV-1",
+   "area": "navigation",
+   "statement": "FluentSMTP lives in the WordPress sidebar under Settings → FluentSMTP. Its own top bar has Dashboard, Settings, Email Logs, Alerts and About, plus a Send Test Email button.",
+   "cites": [
+    {
+     "at": "app/Hooks/Handlers/AdminMenuHandler.php:149",
+     "contains": "'options-general.php'"
+    },
+    {
+     "at": "resources/admin/Application.vue:119",
+     "contains": "title: this.$t('Email Logs')"
+    },
+    {
+     "at": "resources/admin/Application.vue:120",
+     "contains": "title: this.$t('Alerts')"
+    }
+   ]
+  }
+ ]
+}

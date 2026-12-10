@@ -1,0 +1,88 @@
+{
+ "area": "logs",
+ "facts": [
+  {
+   "id": "FSM-LOG-1",
+   "area": "logs",
+   "statement": "Log Emails keeps a record of every email the site sends so you can review, search and resend it. With logging off, only failed and resent emails are logged.",
+   "cites": [
+    {
+     "at": "resources/admin/Modules/Settings/_GeneralSettings.vue:19",
+     "contains": "Keep a record of every email this site sends"
+    },
+    {
+     "at": "app/Services/TransStrings.php:447",
+     "contains": "'__EMAIL_LOGGING_OFF'"
+    }
+   ]
+  },
+  {
+   "id": "FSM-LOG-2",
+   "area": "logs",
+   "statement": "Logs are deleted automatically after a period you choose: 7, 14, 30, 60 or 90 days, 6 months, 1 year or 2 years.",
+   "cites": [
+    {
+     "at": "resources/admin/Modules/Settings/_GeneralSettings.vue:102",
+     "contains": "7: this.$t('After 7 Days')"
+    },
+    {
+     "at": "resources/admin/Modules/Settings/_GeneralSettings.vue:109",
+     "contains": "730: this.$t('After 2 Years')"
+    }
+   ]
+  },
+  {
+   "id": "FSM-LOG-3",
+   "area": "logs",
+   "statement": "Email Logs can be filtered by All, Sent or Failed and by date range, and searched. Each log shows the status, from, to, subject, service used, why it failed, the email body, server response, headers and attachments.",
+   "cites": [
+    {
+     "at": "resources/admin/Modules/Logger/LogFilter.vue:27",
+     "contains": "Date range"
+    },
+    {
+     "at": "resources/admin/Modules/Logger/LogViewer.vue:118",
+     "contains": "Why it failed"
+    },
+    {
+     "at": "resources/admin/Modules/Logger/LogViewer.vue:131",
+     "contains": "Server Response"
+    }
+   ]
+  },
+  {
+   "id": "FSM-LOG-4",
+   "area": "logs",
+   "statement": "A logged email can be resent to its original recipients, your own account email or other addresses; several can be resent or deleted at once with Bulk Action. The log counts how many times each was resent.",
+   "cites": [
+    {
+     "at": "resources/admin/Modules/Logger/ResendDialog.vue:52",
+     "contains": "My account email"
+    },
+    {
+     "at": "resources/admin/Modules/Logger/BulkAction.vue:23",
+     "contains": "Resend Selected"
+    },
+    {
+     "at": "resources/admin/Modules/Logger/LogViewer.vue:74",
+     "contains": "Times Resent"
+    }
+   ]
+  },
+  {
+   "id": "FSM-LOG-5",
+   "area": "logs",
+   "statement": "When FluentCRM is installed, Exclude FluentCRM Emails keeps its campaign and automation emails out of the log.",
+   "cites": [
+    {
+     "at": "resources/admin/Modules/Settings/_GeneralSettings.vue:23",
+     "contains": "!!appVars.has_fluentcrm"
+    },
+    {
+     "at": "resources/admin/Modules/Settings/_GeneralSettings.vue:33",
+     "contains": "Keep campaign and automation emails sent by FluentCRM out of this log."
+    }
+   ]
+  }
+ ]
+}

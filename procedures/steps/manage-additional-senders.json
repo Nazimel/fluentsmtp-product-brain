@@ -1,0 +1,46 @@
+{
+ "id": "manage-additional-senders",
+ "goal": "Send as more From addresses on one toSend or Amazon SES connection",
+ "note": "The address must be on a domain verified with the service.",
+ "requires": [
+  "FSM-CONN-4"
+ ],
+ "aliases": [
+  "multiple from addresses",
+  "extra sender"
+ ],
+ "steps": [
+  {
+   "n": 1,
+   "do": "In the WordPress sidebar, go to Settings → FluentSMTP",
+   "label": "FluentSMTP",
+   "screen": "wp_admin_menu",
+   "route": null,
+   "source": "app/Hooks/Handlers/AdminMenuHandler.php:146"
+  },
+  {
+   "n": 2,
+   "do": "Click Settings in the FluentSMTP top bar",
+   "label": "Settings",
+   "screen": "cmp:Application.vue",
+   "route": null,
+   "source": "resources/admin/Application.vue:118"
+  },
+  {
+   "n": 3,
+   "do": "On a toSend or SES row, click Manage additional sender addresses",
+   "label": "Manage additional sender addresses",
+   "screen": "cmp:Modules/Settings/Connections.vue",
+   "route": null,
+   "source": "resources/admin/Modules/Settings/Connections.vue:138"
+  },
+  {
+   "n": 4,
+   "do": "Type the new address and click Add",
+   "label": "Add",
+   "screen": "cmp:Modules/Settings/SenderManager.vue",
+   "route": null,
+   "source": "resources/admin/Modules/Settings/SenderManager.vue:27"
+  }
+ ]
+}

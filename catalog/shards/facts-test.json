@@ -1,0 +1,24 @@
+{
+ "area": "test",
+ "facts": [
+  {
+   "id": "FSM-TEST-1",
+   "area": "test",
+   "statement": "Email Test sends a test email from any connected address (or the default) to any address, as HTML or plain text, and shows the maximum sending speed the connection allows in emails per second, minute and hour.",
+   "cites": [
+    {
+     "at": "resources/admin/Modules/Test/Test.vue:22",
+     "contains": "Leave empty to use the default connection."
+    },
+    {
+     "at": "resources/admin/Modules/Test/Test.vue:102",
+     "contains": "Maximum sending speed on this connection"
+    },
+    {
+     "at": "app/Http/Controllers/SettingsController.php:280",
+     "contains": "A campaign sender (FluentCRM is the usual one)"
+    }
+   ]
+  }
+ ]
+}
