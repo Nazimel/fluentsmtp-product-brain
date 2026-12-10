@@ -19,7 +19,7 @@ In Claude Code:
 /plugin install fluentsmtp-product-brain@fluentsmtp-product-brain
 ```
 
-You need read access to this private repository. Then just ask; the skill loads
+Then just ask; the skill loads
 itself when a question is about FluentSMTP.
 
 ## How it answers
